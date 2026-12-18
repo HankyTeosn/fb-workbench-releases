@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.3.8",
-  "published_at": "2026-12-18T21:11:11Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.3.8",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.3.8/fb-workbench-v3.3.8.zip",
-  "sha256": "e542662ec086031f1ad33376c998bd8ea587da6a555ea57a7c30eb471f441762",
-  "size": 1627565,
+  "version": "3.3.9",
+  "published_at": "2026-12-18T21:49:44Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.3.9",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.3.9/fb-workbench-v3.3.9.zip",
+  "sha256": "70d947bd1d8d6f529543d85150f9a2ec6380b4afa287b0afeb9e5d2d21278720",
+  "size": 1636434,
   "notes": [
-    "新增「版本与更新」通道：在「关于天枢」核对官方稳定版与 SHA-256，一键下载更新包。",
-    "授权即时锁定：到期、解绑或作废后，付费功能与专业库会锁定并在下次复核时立即生效。",
-    "优化授权后台的总览、卡密库、发卡台与移动端布局。"
+    "重绘「关于天枢」：把模块、数据边界、署名与许可整理成可连续阅读的发行档案，桌面与窄屏分别排版。",
+    "版本与更新改成清晰的版本路线：发现新版时可直接在卡片内下载，保持失败可重试、不自动覆盖当前扩展。",
+    "新增一键复制版本与署名信息；章节目录随阅读位置高亮，封面星图随指针轻微移动，并支持系统深色模式与减少动态效果。"
   ]
 }
