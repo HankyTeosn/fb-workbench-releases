@@ -33,8 +33,8 @@
 `channel/stable.json` 的 `sha256` 与 `size` 对应发布包。Windows PowerShell：
 
 ```powershell
-Get-FileHash .\fb-workbench-v3.3.9.zip -Algorithm SHA256
-(Get-Item .\fb-workbench-v3.3.9.zip).Length
+Get-FileHash .\fb-workbench-v3.4.0.zip -Algorithm SHA256
+(Get-Item .\fb-workbench-v3.4.0.zip).Length
 ```
 
 两个值都要和发布页 / 版本清单一致。不要使用来历不明、版本号更高或校验不符的包。
