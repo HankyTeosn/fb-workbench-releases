@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.3.9",
-  "published_at": "2026-12-18T21:49:44Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.3.9",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.3.9/fb-workbench-v3.3.9.zip",
-  "sha256": "70d947bd1d8d6f529543d85150f9a2ec6380b4afa287b0afeb9e5d2d21278720",
-  "size": 1636434,
+  "version": "3.4.0",
+  "published_at": "2026-12-18T22:43:46Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.4.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.4.0/fb-workbench-v3.4.0.zip",
+  "sha256": "c230103d97e79ee134de46841d352e40c1644630fd5f6265525b462b47d86029",
+  "size": 1645353,
   "notes": [
-    "重绘「关于天枢」：把模块、数据边界、署名与许可整理成可连续阅读的发行档案，桌面与窄屏分别排版。",
-    "版本与更新改成清晰的版本路线：发现新版时可直接在卡片内下载，保持失败可重试、不自动覆盖当前扩展。",
-    "新增一键复制版本与署名信息；章节目录随阅读位置高亮，封面星图随指针轻微移动，并支持系统深色模式与减少动态效果。"
+    "重绘「跨账户三层级总控台」：暖纸与墨绿仪表台、深色主题、七区 KPI 读数卡与更清晰的表格层级；桌面长列表和 390px 窄屏分别排版，窄屏表头自动换行。",
+    "重构选择与筛选反馈：系列、广告组、广告页签显示已选数量；Shift 连选范围；全选按当前可见范围工作；筛选隐藏已选行时明确提示影响范围，可保留可见行或一键清空，并避免误操作隐藏项。",
+    "批量操作坞改为单行呈现范围、户数、花费、成效与操作；高级筛选和数值预设显示生效数量，重置后箭头与状态同步；无效阈值先提示并聚焦输入，不清空已有选择。",
+    "补齐键盘与辅助信息：页签支持方向键、列菜单支持 Esc 回焦、开关与密度按钮同步 ARIA 状态；搜索框 Esc 先清搜索再清选择。移除主要控件的装饰性 emoji，保留投放状态、风险与诊断的语义色。"
   ]
 }
