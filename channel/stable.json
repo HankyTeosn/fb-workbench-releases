@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "3.3.8",
+  "published_at": "2026-12-18T21:11:11Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.3.8",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.3.8/fb-workbench-v3.3.8.zip",
+  "sha256": "e542662ec086031f1ad33376c998bd8ea587da6a555ea57a7c30eb471f441762",
+  "size": 1627565,
+  "notes": [
+    "新增「版本与更新」通道：在「关于天枢」核对官方稳定版与 SHA-256，一键下载更新包。",
+    "授权即时锁定：到期、解绑或作废后，付费功能与专业库会锁定并在下次复核时立即生效。",
+    "优化授权后台的总览、卡密库、发卡台与移动端布局。"
+  ]
+}
