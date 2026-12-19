@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.25.0",
-  "published_at": "2026-12-19T23:04:58Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.25.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.25.0/fb-workbench-v3.25.0.zip",
-  "sha256": "d7cdb40ff2a928de518d0bb3cf61f06b0aa2a2e5ecd3ca497da9f6092df25b07",
-  "size": 1603426,
+  "version": "3.26.0",
+  "published_at": "2026-12-19T23:32:12Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.26.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.26.0/fb-workbench-v3.26.0.zip",
+  "sha256": "d7d928e7f60eb741a59ce42ec7e7bfb6ade64082819b47e7417fb8d406d9859a",
+  "size": 1605580,
   "notes": [
-    "天枢 Zenith v3.25.0 · BM 综合体检严重度、原因与建议迁云端",
-    "• 生产控制面新增 bm.diagnose.classify（模型 zenith-bm-diagnose-v1），控制操作共 16 项。每次调用实时核验许可证、机器绑定、卡状态、计划、有效期和撤销。",
-    "• 综合体检将只读观测换成 13 键脱敏证据：引用、读取成功/在名下标志、角色短枚举、诚信禁用、共享资格状态、验证状态、建档天数、EAAG 类型与页签标志、待付/成员/管理员计数。BM 编号、名称、成员邮箱、完整令牌、Graph 错误原文、Cookie 与原始响应不上送；状态文本仍属于会到自有 Worker 的业务证据。",
-    "• 服务端私有引擎决定 ok / warn / err、全部原因与建议：不可读、不在名下、非 ADMIN、诚信受限为错误；共享资格受限、未验证新 BM、待付堆积、成员较多、缺 EAAG 或缺商务页签为警告。公开 ZenithBmDiagnose 仅投影、验形并按引用回填，不含阈值与原因建议词表；私有引擎不入发行包。",
-    "• 10 弹窗加载公开体检客户端，后台实际体检等待云端裁决。每次开始、失败、拒绝或撤权都会清空旧卡片与复制能力，不展示过期报告；撤权后零新增云端判定与 Graph 读取。",
-    "• 验收：真实 Chromium 扩展与最终 ZIP 独立解压 E2E 各 24/24；真实本地后端 302/302；真实生产远端临时 QA 122/122（专用卡已作废）。测试 Graph 为只读合成夹具，未读取或改动真实广告账户。",
-    "• 成品 output/fb-workbench-v3.25.0.zip：154 文件、1,603,426 字节，SHA-256 d7cdb40ff2a928de518d0bb3cf61f06b0aa2a2e5ecd3ca497da9f6092df25b07；CRC 无坏条，静态体检与打包安全通过。生产 Worker 96da66e1-ba99-4889-a2b7-5eb3c0a735d0。",
-    "• 回滚与边界：本轮迁体检裁决，Graph 采集与真实页面操作仍留本机，无本地严重度回退。服务端加法无新表，旧 v3.24.0 客户端不调用新操作；完整回退请成对使用 v3.24.0 扩展及旧 Worker 3cce3cd1-4cbf-4574-ba43-04cf75a2f9b8。详见 docs/redesign/BM综合体检云端裁决-v3.25.0-验收与边界.md。"
+    "天枢 Zenith v3.26.0 · 同机跨浏览器与重装后的授权自动恢复",
+    "• 原生授权助手升级 v1.1.0：新增 saveRecovery / getRecovery / clearRecovery / recoveryStatus，只用 Windows 当前用户的 DPAPI 加密保管续存授权所需的签名许可证。恢复文件为 %LOCALAPPDATA%\\ZenithAuth\\license-recovery.dpapi，不保存输入过的卡密；不联网、不做授权判定。",
+    "• 扩展后台在激活、续签或已有本地有效授权时自动备份；新浏览器配置或重装扩展首次启动会向本机助手取回凭据，扩展先验签、核对本机机器码，再强制在线 /check。通过后才写回本浏览器，失败不落本地许可证。",
+    "• 离线恢复不落本地、不误删原恢复件；篡改凭据被拒绝；服务端撤销会清本机许可、DPAPI 恢复件与背景状态，下一次启动不复活。旧助手用户更新助手后可由已有有效许可自动回填，无需重新输入卡密。",
+    "• 云端权威模式不下发本地 vk / CEK 信封，恢复的是云端专业版所需的签名许可证；付费算法仍只在服务端私有执行。换机、到期或服务端撤销不能靠旧恢复件绕过。",
+    "• 验收：原生 Rust 单元 70/70、真实跨进程 DPAPI 往返、公开恢复客户端 3/3、离线在线校验 26/26、旧后台恢复回归 38/38；真实 Chromium 多份全新配置＋真实新助手＋本地 Worker/D1 全链 44/44，最终 ZIP 独立解压复跑 44/44。",
+    "• 交付两个包：output/fb-workbench-v3.26.0.zip（154 文件、1,605,580 字节、SHA-256 d7d928e7f60eb741a59ce42ec7e7bfb6ade64082819b47e7417fb8d406d9859a）；output/zenith-auth-host-win64.zip（5 文件、230,536 字节、SHA-256 bd4875e78aa38770594283d0f398aad163223ff204ba9886b11fa895d822b8e9）。首次或升级助手请先退出浏览器，解压新版助手并重新双击安装.bat。",
+    "• 边界与回滚：仅 Windows 当前用户在同一台机器上的浏览器配置间加密恢复；不跨机、不代发卡、不改变生产 Worker 或授权数据库、不使付费算法回本机。撤回扩展至 v3.25.0 会停用自动恢复；卸载新版助手前可恢复旧版助手，服务端撤销状态始终优先。详见 docs/redesign/本机DPAPI授权恢复-v3.26.0-验收与边界.md。"
   ]
 }
