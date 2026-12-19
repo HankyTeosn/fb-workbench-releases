@@ -1,20 +1,24 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.22.0",
-  "published_at": "2026-12-19T21:54:53Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.22.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.22.0/fb-workbench-v3.22.0.zip",
-  "sha256": "239e3ee820f57f9b550da13fc4ea2b91f979ad49b88ba9d55d1d317c3f198dfe",
-  "size": 1598206,
+  "version": "3.23.0",
+  "published_at": "2026-12-19T22:20:48Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.23.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.23.0/fb-workbench-v3.23.0.zip",
+  "sha256": "964704a3171bc04a247a1db3f30b2a1da3e2839358134a84028e124c62665872",
+  "size": 1600390,
   "notes": [
-    "天枢 v3.22.0 · 账号资产状态分类与标签归一迁云端",
-    "范围：账号资产的非规范账户状态分类及短标签改由自有云端私有规则裁决。原始账户名称、编号、卡面、余额、额度、BM 等展示与卡资料只留本机；Graph/GQL 读取、粘贴查重和 UI 操作仍在本机。",
-    "云端：生产控制面新增第 14 项 assets.accountStatus.classify（模型 zenith-asset-status-v1，Worker bcc3d897-bece-4747-8f85-bdc51fcd9687）。每次实时核验许可证、机器、绑定、卡状态、计划、有效期与撤销；数值状态优先（含存活受限、待支付/待结算/宽限期、停用/即将关闭/已关闭、审核中），禁用布尔与状态文本兜底由私有引擎决定。无新 D1 表，响应 no-store，审计只记操作名与账户数。",
-    "公开客户端：新增 12/core/asset-status-client.js（ZenithAssetStatus，不自动建客户端）。只投影批次引用、状态码、停用原因码、状态文本、禁用布尔及账单来源六键；有界整数/文本、禁未知字段，严格验形回包并按引用对齐。不含私有分类、文本词表或本地回退；缺客户端、拒绝、坏回包均不产出规范状态。",
-    "弹窗：09/popup.js 删除本地分类，主表、账单补卡、后台预热与过期刷新均等待云端定稿才合并、渲染和写快照；既有规范快照只复用先前定稿。撤权、解绑或密钥失效清空行、计数、本机快照，并通知后台清共享资产缓存；在途回包不能复活旧数据，之后不再读取 Graph 或请求分类。",
-    "验收：公开客户端源码与成品 ZIP 各 39/39；本地真实后端 284/284（36.5 秒）；真实生产远端 QA 110/110（15441ms，专用卡已作废）；真实 Chromium 扩展源码 28/28、成品 ZIP 独立解压 28/28（0 失败）；check 与 pack-safety 152 文件通过，ZIP CRC 无坏条目。E2E 以合成只读 Graph/GQL 夹具替代 Meta，云端与授权为本机真实 Worker。",
-    "成品：output/fb-workbench-v3.22.0.zip，152 文件，1,598,206 字节，SHA-256 239e3ee820f57f9b550da13fc4ea2b91f979ad49b88ba9d55d1d317c3f198dfe。",
-    "隐私与边界：出站状态文本属于必要业务证据（≤256 字符），会到自有 Worker，不应混入卡号/CVV/令牌等无关秘密。只迁状态分类/标签，不是整条资产或五核心全部；离线无本地规则回退。服务端为加法变更，旧 v3.21.0 客户端不调用新操作；完整成对回退至 v3.21.0 与旧 Worker cdb484a9-b35a-4285-986e-678f43bece4e。详见 docs/redesign/账号资产状态云端归一-v3.22.0-验收与边界.md。"
+    "天枢 Zenith v3.23.0 · 绑卡目标读取计划迁云端，原始账户与支付资料仍留本机",
+    "• 生产控制面新增第 14 项操作 billing.bind.pick.plan（模型 zenith-billing-pick-v1）。每次实时核验许可证、设备绑定、卡状态、计划、有效期与撤销后，由服务端私有规则决定未绑/已绑/未知/停用计数、是否只读未绑、限读数量及本批可读引用顺序。",
+    "• 新增公开客户端 12/core/billing-pick-client.js（ZenithBillingPick，不自动创建客户端）：只投影批次引用、是否有账户编号、停用布尔与支付方式证据，以及只读范围与本轮上限文本；严格验形后按云端引用回填本机原始行。过滤、parseInt、截取和计数公式不进入公开客户端或发行包。",
+    "• 07 绑卡弹窗的只未绑、全读和取消限制均等待云端计划。证据未知时可按需调用一次只读卡方式证据补证后再请云端裁决；停用与未知如实计数，停用不读入。缺客户端、拒绝或畸形回包不执行本地筛选，授权拒绝/解绑/作废会清空名单与草稿。",
+    "• 原始账户编号、姓名、邮箱、Cookie、令牌、真实卡面/卡号/CVV/有效期/额度不出站；支付方式词、限读文本和布尔证据会到自有 Worker。账户页读取与实际绑卡提交仍在本机，本轮不是整条绑卡或五核心全部迁完。",
+    "验收记录：",
+    "• 公开目标计划客户端 17/17、私有引擎对照 5/5、控制客户端 12/12；批绑 219/219、并发 29/29、配对预览 16/16 回归通过。",
+    "• 本地真实 wrangler/D1 后端 284/284、0 失败、36.5 秒 RC0；临时 .dev.vars 最终确认不存在。坏输入不回显，错机 UNBOUND，永久作废后即时 REVOKED。",
+    "• 生产 Worker 3cce3cd1-4cbf-4574-ba43-04cf75a2f9b8；真实生产 HTTPS 临时 QA 116/116、0 失败、34136ms，专用卡已永久作废。",
+    "• 真实 Chromium 扩展链 29/29、0 失败、12209ms；最终 ZIP 独立解压复跑 29/29、0 失败、12149ms。Meta 页面和卡方式证据为只读合成夹具，未向真实广告账户写入。",
+    "成品 output/fb-workbench-v3.23.0.zip：153 文件、1,600,390 字节，SHA-256 964704a3171bc04a247a1db3f30b2a1da3e2839358134a84028e124c62665872。静态体检和 153 文件打包安全通过，ZIP CRC 无坏条。",
+    "回滚：服务端为加法变更、无新 D1 表；完整成对回退至 v3.22.0 扩展与旧 Worker bcc3d897-bece-4747-8f85-bdc51fcd9687。详见 docs/redesign/绑卡目标读取云端裁决-v3.23.0-验收与边界.md。"
   ]
 }
