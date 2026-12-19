@@ -1,23 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.16.0",
-  "published_at": "2026-12-19T19:21:43Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.16.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.16.0/fb-workbench-v3.16.0.zip",
-  "sha256": "b2e663dabb41a269969132e40936aa7970be3dd05e46abce6d17df8f7ee96276",
-  "size": 1576763,
+  "version": "3.16.1",
+  "published_at": "2026-12-19T19:32:44Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.16.1",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.16.1/fb-workbench-v3.16.1.zip",
+  "sha256": "cfa23b5dab3abaaaa46565d3f1150b70f7aa0239b289013ce12a58a25c222113",
+  "size": 1576966,
   "notes": [
-    "天枢 Zenith v3.16.0",
-    "总控台日预算调整换算迁到云端私有规则，公开核心不再携带可执行的预算规划算法；真正修改广告仍先申请任务许可，再由本机执行。",
-    "• 新增云端操作 console.budget.plan：固定金额、百分比增减、跨币种最小单位、四舍五入、ABO 与最低币值跳过均由 Worker 计算；一次批量请求最多 3000 项，控制操作现共 8 项。",
-    "• 新增公开 ZenithConsoleBudget：只上送模式、数值及各目标的引用号、币种、当前日预算；原始广告 ID、名称、Cookie、令牌、卡号/CVV 不上送。回包严格验形后才回填，缺客户端或云端错误直接失败，不本地回退。",
-    "• 批量弹窗、诊断建议调预算与广告组日预算统一等待云端规划。批量按实际应写入条数申请任务票，建议与广告组为 1 单位；撤权后拒绝清旧诊断/命中、拉起激活页，零写入且不提交成功回执。",
+    "天枢 Zenith v3.16.1",
+    "修复上户点「重建到目标户」时的错误：buildOnboardingPlanFromCloud is not defined。上传预览可用，但重建调用的云端规划辅助函数被误放在另一个局部作用域。",
+    "• 06/popup.js 的 buildOnboardingPlanFromCloud 整体移到弹窗 IIFE 顶层，单户重建、批量续建和上传预览都能访问同一云端规划入口；未回退为本地规划。",
+    "• 真实浏览器回归覆盖点击重建按钮到达云端规划入口，并以停止哨兵阻止后续写入；完整验证解绑、重绑、撤销后仍由云端即时校验。测试未创建任何真实广告。",
     "验收",
-    "生产 Worker 97fc0fe4-f435-4404-9db0-ef0893a68947；生产远端 QA 74/74（临时卡已作废）；本地真后端 193/193；公开预算客户端 10/10、控制 12/12。真实总控台扩展源码与最终 ZIP 解压副本各 38/38，覆盖跨币种批量、建议 +20% 调整、广告组日元零小数，以及解绑后云端 403、零写入/零任务票/零回执。静态体检、打包安全与 ZIP CRC 全过。",
-    "成品：output/fb-workbench-v3.16.0.zip（146 文件，1,576,763 字节）",
-    "SHA-256：b2e663dabb41a269969132e40936aa7970be3dd05e46abce6d17df8f7ee96276",
-    "边界与回滚",
-    "迁的是预算调整数值与可执行性规划；Meta 写入与本机回执自报未变，console.operations.run 是通用写门禁，不与某次预算规划做不可伪造绑定；其它核心规则未全部迁云。无 D1 结构变更；回退客户端与 Worker 到 v3.15.1 / 600ccd22-fac8-4b31-988c-f7af2537fd1c 会恢复旧版本地预算换算。"
+    "仅客户端修复，服务端和 Worker 不变。公开上户客户端 9/9；重建前置守卫 113/113；check 静态体检、146 文件打包安全与 CRC 通过。最终 ZIP 独立解压后的真实 06 弹窗与本地 wrangler/D1 联调 26/26，0 失败。临时测试卡已作废，本地 .dev.vars 未残留。",
+    "成品：output/fb-workbench-v3.16.1.zip（146 文件，1,576,966 字节）",
+    "SHA-256：cfa23b5dab3abaaaa46565d3f1150b70f7aa0239b289013ce12a58a25c222113",
+    "使用与回滚",
+    "更新到 v3.16.1 后，在扩展管理页重新加载扩展，再重开上户面板上传文件并点重建。授权与云端接口无需变更。仅回退客户端到 v3.16.0 会恢复该报错；原始问题不是文件太大或账号被封，当时限制已在 v3.15.1 修复。本次测试的停止哨兵仅用于证明进入云端规划入口，未实际提交广告对象。"
   ]
 }
