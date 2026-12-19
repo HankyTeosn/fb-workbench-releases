@@ -7,15 +7,15 @@
 - **开发者 / 仓库：** HankyTeosn
 - **许可：** MIT（随扩展包附 `LICENSE`）
 
-> 本仓库只分发扩展发行成品与原生授权助手安装程序，不包含扩展源码、原生助手或授权服务源码、客户数据或任何密钥。它不是源代码仓库，也不接收问题反馈单。Release 页面自动附带的 `Source code (zip)`、`Source code (tar.gz)` 仅为 GitHub 自动生成的公开仓库快照，不是扩展或原生助手安装包。
+> 本仓库只分发扩展发行包与原生授权助手安装程序，不存放扩展开发仓库、授权服务源码、客户数据或任何生产密钥。扩展包含运行所需脚本、界面、免费基础算法与云端客户端；部分客户端业务逻辑仍可阅读，云端付费结果与评分规则不以明文随包分发。Release 页面自动附带的 `Source code (zip)`、`Source code (tar.gz)` 仅为 GitHub 自动生成的公开渠道快照，不是扩展或原生助手安装包。
 
 ## 首次安装：扩展与 Windows 原生授权助手
 
 免费功能只需要扩展；激活专业版还需要 Windows 原生授权助手。它们是两个独立安装项，均从 [最新 Release](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest) 的 **Assets** 下载：
 
-| 附件 | 用途 | 当前版本校验（v3.7.0） |
+| 附件 | 用途 | 当前版本校验（v3.8.0） |
 |---|---|---|
-| `fb-workbench-v3.7.0.zip` | 天枢扩展成品，后续也从这里更新 | 1,591,680 字节；SHA-256 `5fdc366fdbcb329b933c107aeb4d65c2ea2fd24258d095f40471d8bb7950c6c5` |
+| `fb-workbench-v3.8.0.zip` | 天枢扩展包，后续也从这里更新 | 1,590,177 字节；SHA-256 `2dd825c6c782d840d7206066204e26183ff53bab415daca690c073c89f698ba8` |
 | `zenith-auth-host-win64.zip` | Windows 10/11 原生授权助手，只在本机计算设备机器码 | 219,345 字节；SHA-256 `b62c04d458f4a16e166c4413089373ca0787469262b58a9747ec90f12a7ead8c` |
 
 ### 安装原生授权助手
@@ -29,7 +29,7 @@
 
 ### 安装扩展
 
-1. 完整解压 `fb-workbench-v3.7.0.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
+1. 完整解压 `fb-workbench-v3.8.0.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
 2. 在 Chrome 或 Chromium 兼容浏览器打开 `chrome://extensions`，开启「开发者模式」。
 3. 点「加载已解压的扩展程序」，选择含 `manifest.json` 的目录。
 4. 如果中文 Windows 自带解压后的文件中文名显示异常，请用支持 UTF-8 文件名的方式解压；Chrome 不能读带 `_` 开头条目的目录（`_locales` 除外），也不支持直接安装拖入的 zip。
@@ -58,8 +58,8 @@
 `channel/stable.json` 的 `sha256` 与 `size` 对应发布包。Windows PowerShell：
 
 ```powershell
-Get-FileHash .\fb-workbench-v3.7.0.zip -Algorithm SHA256
-(Get-Item .\fb-workbench-v3.7.0.zip).Length
+Get-FileHash .\fb-workbench-v3.8.0.zip -Algorithm SHA256
+(Get-Item .\fb-workbench-v3.8.0.zip).Length
 ```
 
 两个值都要和发布页 / 版本清单一致。不要使用来历不明、版本号更高或校验不符的包。
