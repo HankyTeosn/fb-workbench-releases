@@ -1,23 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.13.0",
-  "published_at": "2026-12-19T17:52:34Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.13.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.13.0/fb-workbench-v3.13.0.zip",
-  "sha256": "f54b579d6c0ae3878aa0659e03309d962733c2ce7c4b951b2f807b147e70eecd",
-  "size": 1571981,
+  "version": "3.14.0",
+  "published_at": "2026-12-19T18:15:06Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.14.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.14.0/fb-workbench-v3.14.0.zip",
+  "sha256": "cd970d61881e641ad19cf3c421bcdb0e1cfd09aee66bf7d288052804f4c3c2e8",
+  "size": 1569401,
   "notes": [
-    "天枢 Zenith v3.13.0",
-    "总控台自动调控规则求值迁到自有云端 Worker，公开客户端不再包含规则求值引擎。",
-    "• 新增 console.automation.evaluate：按许可证、设备、卡状态、计划、到期与撤销实时鉴权，在服务端私有规则引擎中计算条件命中、逻辑组合、冷却跳过、动作优先级与日预算上下调（含百分比/固定金额和币种最小单位）。一次最多 80 条规则、3000 个候选广告对象。",
-    "• 新增公开 12/core/console-automation-client.js：发送前只投影白名单规则/指标字段；规则 ID 与对象 ID 换成槽位引用，响应后严格验形再在本机换回；令牌、Cookie、邮箱、支付资料、未知字段不进入请求。未启用名称关键词时对象名不上送；启用关键词规则时相应对象名会用于匹配。",
-    "• 06/cockpit.js 的试跑预览与命中执行改用云端命中，不保留本地规则求值回退；06/kill-client.js 保留编辑与展示，原 06/kill.js 及服务端私有引擎不进入发行包。",
-    "• 执行命中仍走本机 Meta 写入通道：暂停与调预算先申请 console.operations.run 短时任务票（按本次写入目标条数计单位），写成功后提交 completed 回执。缺少客户端或拒签时不发写入；授权拒绝清空诊断/命中并触发既有锁页清证。",
+    "天枢 Zenith v3.14.0",
+    "BM 邀请失败原因与自动降级/重试策略迁到自有云端 Worker；公开客户端只保留脱敏投影和结果消费。",
+    "• 新增 bm.invite.classify：按许可证、机器、绑定卡状态、到期与撤销实时鉴权，由服务端私有 BM 邀请引擎判定失败类型、中文说明，以及停止轮转、跳过令牌、尝试降级角色/安全邮箱、查询待处理邀请等策略。额外控制限流桶为每 IP 每分钟 1200、每卡每分钟 900；审计只记操作与摘要，不写错误原文。",
+    "• 公开客户端只投影 code/error_subcode/subcode 与 message/error_user_msg/error_user_title/error 这组白名单字段；出站前把常见邮箱、EAAG 令牌及 cookie/access_token/authorization 赋值替换为占位，截断过长文案；未知字段和原始 Graph 错误对象不上送。服务端再次验形并只返回结构化分类与展示说明。",
+    "• 邀请后台的 Graph 失败路径改为等待云端分类，不保留本地分类回退；缺客户端时不悄悄继续轮转。原有邀请流程/自动接受入组的 bm.tools.run 任务票照旧，失败分类本身不另领票；真正的 Graph 请求、令牌读取与重试仍在本机。",
     "验收与边界",
-    "生产 Worker 9ccec1e8-62e1-4f2e-905d-1ec6a2c13291；生产临时 QA 53/53（已作废）、本地真实后端 134/134、公开自动调控客户端 6/6、真实扩展总控台链 32/32、最终 ZIP 解压副本 32/32、任务入口回归 29/29、上户规划链 24/24，静态体检与 144 文件打包安全通过。",
-    "成品：output/fb-workbench-v3.13.0.zip（144 文件，1,571,981 字节）",
-    "SHA-256：f54b579d6c0ae3878aa0659e03309d962733c2ce7c4b951b2f807b147e70eecd",
-    "这只是自动调控规则求值的纵切，不是五块核心全部迁完。云端负责命中/预算决策，规则配置、命中到写命令的适配及 Meta Graph 执行仍在本机；任务票是通用写门禁，回执由客户端自报，不能防改包或冒充硬件证明。无逐户自动计量；其余总控台动作、资产、绑卡、上户与 BM 的内部规则仍在继续迁移。更新时按 README 替换扩展文件，在扩展管理页重新加载，不影响现有授权绑定。"
+    "生产 Worker 0d5e1ab8-bfbf-4f23-87dc-5aaa2b904e9e；生产临时 QA 58/58（已作废）、本地真实后端 148/148、公开 BM 邀请客户端 13/13、控制客户端 12/12；真实扩展邀请链 33/33（含成功邀请/自动入组任务票、1752206 失败分类/配额提示、拒绝后不发请求），最终 ZIP 解压副本 33/33，静态体检、144 文件打包安全与 ZIP CRC 通过。",
+    "成品：output/fb-workbench-v3.14.0.zip（144 文件，1,569,401 字节）",
+    "SHA-256：cd970d61881e641ad19cf3c421bcdb0e1cfd09aee66bf7d288052804f4c3c2e8",
+    "这只是 BM 邀请失败分类的纵切，不是 BM 或五块核心全部迁完。正则脱敏只覆盖已知凭据形态，不是完整 DLP；仍需向自有 Worker 发送裁剪后的错误短文案。Graph 执行仍在本机，任务回执由客户端自报，不防改包或冒充硬件证明。更新时按 README 替换扩展文件并在扩展管理页重新加载，不影响现有授权绑定。"
   ]
 }
