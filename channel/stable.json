@@ -1,22 +1,23 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.16.1",
-  "published_at": "2026-12-19T19:32:44Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.16.1",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.16.1/fb-workbench-v3.16.1.zip",
-  "sha256": "cfa23b5dab3abaaaa46565d3f1150b70f7aa0239b289013ce12a58a25c222113",
-  "size": 1576966,
+  "version": "3.17.0",
+  "published_at": "2026-12-19T19:52:26Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.17.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.17.0/fb-workbench-v3.17.0.zip",
+  "sha256": "ea0092400c787f4f7083448bf68791bea7b9866edc5e97bae14a332343057748",
+  "size": 1580743,
   "notes": [
-    "天枢 Zenith v3.16.1",
-    "修复上户点「重建到目标户」时的错误：buildOnboardingPlanFromCloud is not defined。上传预览可用，但重建调用的云端规划辅助函数被误放在另一个局部作用域。",
-    "• 06/popup.js 的 buildOnboardingPlanFromCloud 整体移到弹窗 IIFE 顶层，单户重建、批量续建和上传预览都能访问同一云端规划入口；未回退为本地规划。",
-    "• 真实浏览器回归覆盖点击重建按钮到达云端规划入口，并以停止哨兵阻止后续写入；完整验证解绑、重绑、撤销后仍由云端即时校验。测试未创建任何真实广告。",
+    "天枢 Zenith v3.17.0",
+    "BM 待付账户的识别、严格度分类、去重、排序和金额文案迁到云端私有规则；原始支付卡显示串仍只留本地，公开核心不再带待付清单归一实现。",
+    "• 新增云端操作 bm.unpaidAccounts.normalize（模型 zenith-bm-unpaid-accounts-v1），控制操作现共 9 项。按许可证、机器、绑定、卡状态、计划、有效期与撤销实时鉴权；最多 5000 条输入。Worker 判定待支付/宽限期/待结算及一般欠款、首次去重、等级与余额排序、币种最小单位展示和默认名称。",
+    "• 新增公开 ZenithBmUnpaid：只上送有界白名单元数据（账户 ID/名称、数值状态/余额、原币种、归属 BM ID/名称），不上送卡显示串、funding_source_details、完整卡号、CVV、令牌或 Cookie。回包严格验形，再按引用号在本地补回支付卡显示串和付款链接；缺客户端或云端失败不本地回退。",
+    "• 修复生产环境与本地 ICU 名称排序表不一致：同等级同余额时改为 UTF-16 码元顺序，旧私有参考与私有服务端副本一同收紧，保证云端清单顺序确定。真实弹窗默认显示严格待付；勾选停用/活跃欠款仍只做本地展示筛选。授权拒绝（含后台 LICENSE_REQUIRED）时清空旧清单、徽标、合计并禁用复制。",
     "验收",
-    "仅客户端修复，服务端和 Worker 不变。公开上户客户端 9/9；重建前置守卫 113/113；check 静态体检、146 文件打包安全与 CRC 通过。最终 ZIP 独立解压后的真实 06 弹窗与本地 wrangler/D1 联调 26/26，0 失败。临时测试卡已作废，本地 .dev.vars 未残留。",
-    "成品：output/fb-workbench-v3.16.1.zip（146 文件，1,576,966 字节）",
-    "SHA-256：cfa23b5dab3abaaaa46565d3f1150b70f7aa0239b289013ce12a58a25c222113",
-    "使用与回滚",
-    "更新到 v3.16.1 后，在扩展管理页重新加载扩展，再重开上户面板上传文件并点重建。授权与云端接口无需变更。仅回退客户端到 v3.16.0 会恢复该报错；原始问题不是文件太大或账号被封，当时限制已在 v3.15.1 修复。本次测试的停止哨兵仅用于证明进入云端规划入口，未实际提交广告对象。"
+    "最终生产 Worker 30c943c1-d0f4-4c89-adb8-5e2161464432；生产远端 QA 79/79（临时卡已作废）；本地真实后端 216/216；公开待付客户端 9/9、控制 12/12、BM 资产 10/10、BM 邀请 13/13、预算 10/10、后台路由 47/47。真实扩展源码待付链 25/25；最终 ZIP 独立解压副本待付 25/25、旧资产链 24/24、旧邀请链 33/33。静态体检、打包安全与 ZIP CRC 全过，147 条目与源码逐字节一致。",
+    "成品：output/fb-workbench-v3.17.0.zip（147 文件，1,580,743 字节）",
+    "SHA-256：ea0092400c787f4f7083448bf68791bea7b9866edc5e97bae14a332343057748",
+    "边界与回滚",
+    "迁的是待付清单裁决；更早的 Graph 读取、令牌使用、付款页跳转、支付卡验证、邀请执行及其它工具仍按现状运行。账户名称/ID、余额、状态、币种与归属 BM 标识会发送到自有 Worker，属于待付判定必要元数据；原始卡资料本地处理。E2E 解绑路径是本地许可门禁先拦截，云端 403 REVOKED 由生产远端和客户端单测覆盖。无新 D1 表；可按 v3.16.1 客户端与旧 Worker 97fc0fe4-f435-4404-9db0-ef0893a68947 成对回滚，会恢复旧的本地规则与排序平手差异。详见 docs/redesign/BM待付账户归一-v3.17.0-验收与边界.md。"
   ]
 }
