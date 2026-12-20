@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.29.0",
-  "published_at": "2026-12-20T01:01:16Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.29.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.29.0/fb-workbench-v3.29.0.zip",
-  "sha256": "da25e7e0e75c632cc3325dafe3c3376aec6ef57718c4f75cbef8bc4b7c7c2ca7",
-  "size": 1613813,
+  "version": "3.30.0",
+  "published_at": "2026-12-20T01:31:20Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.30.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.30.0/fb-workbench-v3.30.0.zip",
+  "sha256": "072a13d299ddc975f13e36a1ce6d442dcf2d313e5b3014c66b12e3f157fffa5e",
+  "size": 1616479,
   "notes": [
-    "天枢 v3.29.0 · 绑卡“对照已用卡”识别迁云端",
-    "• POST /api/v1/core/control 新增第 19 项 billing.cards.used.classify（模型 zenith-billing-used-v1）。服务端按抽象标签关系裁决保留、已用、重复歧义与观察数；每次实时核验许可证、设备、卡状态、计划、有效期及撤销。无新 D1 表，审计只留操作名、条数与通用摘要。",
-    "• 公开客户端 ZenithBillingUsed 在本机把观察到的四位尾号映射成仅本次调用有效的 k0/k1… 标签，只上送卡片引用/抽象标签及观察标签集合；原始卡号、有效期、CVV、真实尾号、户名/邮箱/令牌/Cookie 不出站。返回只验形并按引用恢复本机原对象与原始尾号，客户端不含私有命中规则。",
-    "• 07 弹窗删除旧本地 pickUnusedCards：保留/删除、重复尾号保留和计数来自云端；正常对照回填原卡全文，重复尾号歧义不删卡。缺客户端、拒绝、断网或坏回包失败关闭：清已用/剩余派生展示，保留原始待绑卡输入，不本地猜、不回退旧算法。",
-    "• 验收：公开客户端 28 项、私有引擎 7 项（173 次分类）、控制客户端 12 项、真实本地 Worker/D1 后端 329 项；真实 Chromium 扩展源码与成品 ZIP 独立解压各 21/21。生产临时 QA 137 项（专用卡已作废），含 oracle 对账、敏感零回显、额外字段拒绝、错机 UNBOUND 与撤权 REVOKED。旧绑卡编排 219 项、并发 29 项、计划预览 16 项通过。",
-    "• 扩展成品 output/fb-workbench-v3.29.0.zip：157 文件、1,613,813 字节，SHA-256 da25e7e0e75c632cc3325dafe3c3376aec6ef57718c4f75cbef8bc4b7c7c2ca7。生产 Worker 88ae55bc-d92e-4363-a9e3-2e60e14667a7，控制操作共 19 项。",
-    "• 边界与升级：仅迁“已用卡识别”结果，不改实际绑卡/写任务、Meta 表单或账单页读取，不是五核心整体迁完。抽象标签只保护原始卡资料不出站，不是密码学匿名化；有界标签关系与计数仍到自有 Worker。旧 v3.28.0 扩展不调用第 19 项，可与新 Worker 共存；完整回退用 v3.28.0 扩展与 Worker 997e6dfd-e9fb-46ed-af53-7f3be727b65c，同时失去本项能力。"
+    "天枢 v3.30.0 · 绑卡输入自检迁云端，原始卡面仍只留本机",
+    "• POST /api/v1/core/control 新增第 20 项 billing.cards.check（模型 zenith-billing-cardcheck-v1）。私有规则按每张卡的匿名事实给出问题码、必要数值及先后顺序：号长、Luhn、安全码位数、有效期格式/已过期/过远、与前卡重复。每次实时核验许可证、机器、卡状态、计划、有效期与撤销。",
+    "• 公开 ZenithBillingCardCheck 仅在本机读取卡面并投影卡片引用、位数、Luhn 结果、是否 Amex、CVV 位数、有效期状态和匿名重复组，不含规则或答案；回包只验形，却按本机原始尾号/有效期排版问题。卡号、有效期、CVV、尾号、户名、令牌、Cookie 不上送。",
+    "• 07 弹窗删除本地 Luhn、位数、有效期和重复判定规则。有问题时展示云端问题并保留输入；空问题集才进入既有云端配对计划。缺客户端、断网、拒绝、超时或坏回包失败关闭，无本地替代；拒绝不再误报成普通网络故障，不创建任务票或发起支付写。",
+    "• 验收：公开客户端 62 项、私有引擎 8 项（216 组策略）、控制客户端 12 项、真实本地 Worker/D1 后端 338 项。真实 Chromium 扩展源码与最终 ZIP 独立解压各 24/24；旧已用卡真实链在最终 ZIP 复跑 21/21。旧绑卡编排 219、并发 29、解析 120 项通过；全部 158 个发行文件安全检查通过。",
+    "• 成品 output/fb-workbench-v3.30.0.zip：158 文件、1,616,479 字节，SHA-256 072a13d299ddc975f13e36a1ce6d442dcf2d313e5b3014c66b12e3f157fffa5e。生产 Worker 20bb8c4b-a94c-4aa7-99da-ff2960e55da1，控制操作共 20 项；真实生产临时 QA 142/142（专用卡已作废）。",
+    "• 边界与升级：只迁输入预检裁决，不是绑卡全链或五核心全部迁完；实际提交、Meta 鉴权、账单页和写任务门禁仍在既有边界。过期/过远由本机时钟形成事实，云端不独立核验真实卡号、Luhn 或时间。匿名引用/标签不是加密，有界观测、问题与计数仍到自有 Worker；旧 v3.29.0 扩展不调用第 20 项，可与新 Worker 共存。完整回退用 v3.29.0 扩展与 Worker 88ae55bc-d92e-4363-a9e3-2e60e14667a7，同时失去本项云端预检。"
   ]
 }
