@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.34.0",
-  "published_at": "2026-12-20T03:59:35Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.34.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.34.0/fb-workbench-v3.34.0.zip",
-  "sha256": "b4dd8b7e843aa79dd3aad859a545595d4e85f47798036e430d39e86c82b059f3",
-  "size": 1627857,
+  "version": "3.35.0",
+  "published_at": "2026-12-20T04:39:37Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.35.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.35.0/fb-workbench-v3.35.0.zip",
+  "sha256": "842a843b4e74cc6a5856cde0e39a82e10f38751f4393b2820376de7ae2b3feda",
+  "size": 1630350,
   "notes": [
-    "天枢 v3.34.0 · BM 自动接受邀请的结局与重试信号交由云端裁决，原始回执只留本机",
-    "• POST /api/v1/core/control 新增第 24 项 bm.acceptInvite.classify（模型 zenith-bm-accept-outcome-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎按本机送来的有界回执证据判定确认接受、待管理员批准、已是成员、限流、认证/过期、其他拒绝或无法确认，并下发状态、语气、展示文案、限流与认证重试信号。",
-    "• 公开 ZenithBmAcceptOutcome 只在本机解析与脱敏投影，再验形和回填；只上送 HTTP 状态、七项回执布尔/短文案，或有界错误码、子码、类型、瞬时标志与脱敏短文案，不送原始回执对象、完整邀请令牌、邮箱、Cookie 密文或访问令牌。脱敏是模式投影，短业务文案仍到自有 Worker，不是匿名化保证。回包仅模型与一条裁决且 no-store。",
-    "• bg/10.js 删除旧本地接受结局分类调用，全部改等云端裁决；旧 FBPartnerV2Core.classifyAccept 仅留失败关闭桩。只有云端 rateLimited 才触发原有的一次限时再试，只有云端 retryableAuth 才触发原有备用令牌切换；缺客户端、授权拒绝、断网或坏回包上抛为云端未判定，不当成 Meta 普通拒绝或成功，不本地兜底。实际 Graph/Relay 邀请接受、令牌采集、页面回执读取、等待及重试动作仍由本机执行，云端不代替 Meta。",
-    "• 验收：公开客户端 10/10、私有引擎 7/7、控制客户端 12/12（24 项）、真实本地 Worker/D1 后端 383/383；旧接受邀请专项 46 项与后台云端专项 111 项通过，162 个发行文件安全检查与静态体检通过。真实 Chromium 扩展源码与成品 ZIP 独立解压全链各 26/26（0 失败）；真实扩展弹窗与后台，Meta 回执为合成夹具，未写真实 Meta 资产。",
-    "• 生产 Worker b96b20d7-a191-4cae-aa77-164f6e589da4（控制 24 项）；真实生产临时 QA 165/165、0 失败，专用卡已永久作废。成品 output/fb-workbench-v3.34.0.zip：162 文件、1,627,857 字节，SHA-256 b4dd8b7e843aa79dd3aad859a545595d4e85f47798036e430d39e86c82b059f3；CRC 无坏条，私有引擎、测试与报告不入包。",
-    "• 边界与回滚：本轮只迁接受邀请回执的结局解释、限流/认证重试信号与文案，不是 BM 自动接受全模块、真实入组动作或五核心迁完；令牌来源、页面动作、重试调度、回执采集仍在本机，脱敏后的短文案及有界错误观测属于到自有 Worker 的业务证据。服务端为加法变更，无新表；旧 v3.33.0 扩展不调用第 24 项，可与新 Worker 共存。完整回退用 v3.33.0 扩展与 Worker e31f849e-91a1-4441-80d5-98e4b9594cfb，同时失去本项；新扩展遇旧 Worker 不会本地兜底猜结局。"
+    "天枢 v3.35.0 · 上户导入体检分级由云端私有规则裁决，公开客户端不再携带措辞正则",
+    "• POST /api/v1/core/control 新增第 25 项 onboarding.issues.classify（模型 zenith-onboarding-issue-levels-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎按旧产品优先级把提醒判为阻塞、延后或留意，默认留意且不自造未知。回包仅模型与逐条引用/等级，不回显提醒正文。",
+    "• 公开 ZenithOnboardingIssues 只在本机做严格投影、验形并按原文次序回填四组，不含 IV_BLOCK/IV_DEFERRED/IV_WARN 或其他本地分类兜底。单次最多 20,000 条、每条最多 65,536 字符、整单最多 800 万字符；只送匿名序号与原提醒正文，不送导入表、账户/身份、令牌、Cookie、卡号/CVV 或未知字段。提醒可能含系列/广告名等业务文本，属于到自有 Worker 的业务证据，不是匿名化保证；回包 no-store。",
+    "• 06 弹窗在规划客户端后、授权控制客户端后加载公开分级客户端，删除旧本地措辞规则与分类函数；sync splitIssues 只剩失败关闭桩。预览摘要、计数、重建入口与重建确认/并行预检均在真实云端分级成功后发布；缺客户端、授权拒绝、断网或坏包时隐藏重建入口、撤下旧预览与结论并明示本次未完成，不将未判定显示成可以建或普通留意。实际导入解析、规划、Meta 写入仍在本机。",
+    "• 验收：公开客户端 15/15、私有引擎 22/22（35 固定例＋300 混合证据性质例）、控制客户端 12/12（25 项）、真实本地 Worker/D1 后端 394/394；旧上户绑定、分级展示与重建确认回归通过，163 个发行文件安全检查与静态体检通过。真实 Chromium 扩展源码与成品 ZIP 独立解压全链各 31/31（0 失败）；分级走真实云端，规划后的提醒样本为合成夹具，未写真实 Meta。",
+    "• 生产 Worker aee44ec4-b1c8-4100-bd01-bd8099165785（控制 25 项）；真实生产临时 QA 171/171、0 失败、21427ms，专用卡已永久作废。成品 output/fb-workbench-v3.35.0.zip：163 文件、1,630,350 字节，SHA-256 842a843b4e74cc6a5856cde0e39a82e10f38751f4393b2820376de7ae2b3feda；CRC 无坏条，私有引擎、授权服务代码、测试、报告与生产密钥不入包。",
+    "• 边界与回滚：本轮只迁导入体检提醒的分级与显示/确认结论，不是导入解析、上户规划、真实 Meta 写入、自动续跑或五核心整体迁完。授权用户可直接调用公开客户端，云端按收到的有界原文分级，不另证其必由规划器生成。服务端为加法变更，无新表；旧 v3.34.0 扩展不调用第 25 项，可与新 Worker 共存。完整回退用 v3.34.0 扩展与 Worker b96b20d7-a191-4cae-aa77-164f6e589da4，会恢复旧本地分级；新扩展遇旧 Worker 不会本地猜等级。"
   ]
 }
