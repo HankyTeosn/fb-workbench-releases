@@ -4,6 +4,7 @@
 
 - **最新稳定版与下载：** [Releases](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest)
 - **扩展内检查的版本清单：** [`channel/stable.json`](channel/stable.json)
+- **历史版本：** 只保留标题、更新记录与校验信息供追溯，旧安装包已下架；请从最新稳定版下载。每次发布新稳定版时，旧版附件自动下架。
 - **开发者 / 仓库：** HankyTeosn
 - **许可：** MIT（随扩展包附 `LICENSE`）
 
