@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.38.0",
-  "published_at": "2026-12-20T06:26:28Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.38.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.38.0/fb-workbench-v3.38.0.zip",
-  "sha256": "33a833284d92d2c4be847ae1c2bcbe5b658978b6b2420050d8e1f3665699346e",
-  "size": 1638626,
+  "version": "3.39.0",
+  "published_at": "2026-12-20T07:04:35Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.39.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.39.0/fb-workbench-v3.39.0.zip",
+  "sha256": "480407cdbab6ad1ad6e8257e24a3d3d261fd4a0b87dcace96bc6da05682a1df9",
+  "size": 1642254,
   "notes": [
-    "天枢 v3.38.0 · 绑卡后回账由云端私有规则裁决，卡尾号与账单原始回执只留本机",
-    "• POST /api/v1/core/control 新增第 28 项 billing.bind.settle.classify（模型 zenith-billing-settle-outcome-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎只从有界观察判定回执是否可用、bound/unbound/unknown 与是否 mismatch。无新 D1 表，审计只记既有摘要与条数，不存原始账单或 GraphQL 回执。",
-    "• 公开 ZenithBillingSettle（12/core/billing-settle-outcome-client.js）只做两种本机投影：账单页给 source/method(三态)/targetWanted/observedTail/targetMatched；GraphQL 给 source/cardListed/observedTail/emptyFlag/accountExists/targetWanted/targetMatched。二者均为布尔或固定枚举，不自动建传输；validatePayload 严格验形与关系，validateResult 只验四字段与枚举，分类规则仅在服务端私有引擎。",
-    "• 07 弹窗加载公开回账客户端。settleAccount 的 toState 改异步，页面首次观察、等待后重读与 GraphQL 兜底都先等真实云端裁决：只有云端 usable=true 且 state=bound 才回填绑定，mismatch 由云端布尔决定并附本地展示尾号；unbound/unknown 按云端状态处理。实际只读 findAccount/cardLookup、保存回执 verified:false 后的等待次数、重试节奏、页面写入与任务票仍在本机。",
-    "• 缺公开模块、NO_CREDENTIAL、授权拒绝、断网、超时或坏包时，不把未读到当没绑上，不把 GraphQL 原始尾号当本地权威，不记成功也不误记失败；返回“云端绑卡回执判定未完成”，保留卡与户待核实、卡继续暂留，撤销/解绑等授权失败另由门禁复核。",
-    "• 验收：公开回账客户端 16 passed、私有引擎 19 passed（另 43 组穷举观察）、控制客户端 12/12（28 项）、绑定旧测 219/219、并发 29/29、新回账界面专项 78/78；真实本地 Worker/D1 后端 433/433、0 失败、52.3 秒。真实 Chromium 扩展源码与成品 ZIP 独立解压各 29/29、0 失败（约 22 秒），覆盖命中记成功、别的尾号待核实不记成功、5 次页读不清后 GraphQL 云端裁决、503 故障关闭与永久作废 REVOKED；166 个发行文件安全检查与静态体检通过。页面卡写入/GraphQL 读数为合成通道夹具，云端裁决、任务签发/回执与真实 HTTPS 为本地 Worker，不声称真实 Meta 绑卡。",
-    "• 生产 Worker c0de5824-a5b4-4429-83b1-a629153fe9f4（控制 28 项）。真实生产临时 QA 191/191、0 失败、约 31.9 秒，专用卡已作废。成品 output/fb-workbench-v3.38.0.zip：166 文件、1,638,626 字节、SHA-256 33a833284d92d2c4be847ae1c2bcbe5b658978b6b2420050d8e1f3665699346e；CRC 无坏条，私有引擎、授权服务源码、测试、报告与密钥不入包。",
-    "• 边界与回滚：只迁回账观察的权威归因与状态/不匹配结论，不是实际 Meta 绑卡、保存、页面/GraphQL 读取或全部绑卡流程迁云；布尔观察与目标是否命中仍是到自有 Worker 的业务证据。旧 v3.37.0 扩展不调用第 28 项，可与新 Worker 共存；新扩展遇旧 Worker 失败关闭为待核实，不回退本地规则。完整回退用 v3.37.0 成品与 Worker a76ed53e-97c4-47e7-83db-700ea3f85a6d。"
+    "天枢 v3.39.0 · 总控台开跑前体检由云端私有规则裁决，支付文案与主页像素编号只留本机",
+    "• POST /api/v1/core/control 新增第 29 项 console.preflight.evaluate（模型 zenith-console-preflight-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎只从三组有界布尔与计数观察，依次判定账户与支付方式、主页、像素各自是 pass、block 还是 unknown，并返回十九种固定码。无新 D1 表，审计只记操作名、既有摘要与条数 3，不保存账户资料、支付文案、主页像素数据或回执。",
+    "• 公开 ZenithConsolePreflight（12/core/console-preflight-client.js，不自动建传输）只折本机实读并严格验形：账单投影六键只读/可建/已列支付方式/状态已知或健康/停用原因存在；主页投影已读、清单与错误计数、目标模式及命中、按表数量与缺失数；像素投影已读、数量、是否有偏好/命中及下一页。它只做白名单投影和回填，不含判定规则；缺客户端或传输 NO_CREDENTIAL，授权异常透传，缺行、重复或未登记码按坏回包关闭。",
+    "• 判定仍在服务端：账户！read → unknown(not_read)，canCreateAds → pass(funded/prepaid)，否则按已知不健康或停用原因分 disabled/no_funding；主页未读到、清单空、接口失败或面板未命中均按证据边界保留 unknown，不把清单外或查不全说成没权限，按表模式只判 sheet_listed/sheet_unlisted；像素未读到 unknown，清单零个 block，填的未命中且还有下一页 unknown，否则按是否明确查完分 not_in_page/unlisted，可用为 pass。公开端没有这些优先级或规则表。",
+    "• 06/popup.js 的 async runPreflight 仍在本机并行只读账单、主页和该户像素（各自 6 秒超时），再等真实云端 normalize。界面只按云端 status 回填 ✓/✗/…，按云端 code 使用本机原始数据展示资金文案、主页编号/权限细节、像素编号名称；状态与结论不再由这些文案决定。缺模块、授权拒绝、断网、超时或 HTTP 200 残缺包撤下三项旧结论并显示“云端体检未完成，本项未判定”，不保留旧✓、不输出满足或阻断结论、不本地兜底；授权拒绝另走既有门禁复核。实际重建、Meta 读写、任务票与各节点守卫未改。",
+    "• 验收：公开客户端 12 passed；私有引擎 194 passed、另 263 组独立 oracle 对账；控制客户端 12/12（29 项）；新界面专项 898 passed；真实本地 Worker/D1 后端 460/460、0 失败、53.9 秒，含真实 HTTPS 全满足/停用与部分失败/无法读取/预付按表/未列明等多态对账、夹带或自相矛盾观察双端拒绝、错机 UNBOUND 与撤卡 REVOKED；167 个发行文件安全检查与静态体检通过。真实 Chromium 扩展源码与成品 ZIP 独立解压各 25/25、0 失败（约 16 秒），从真实 CSV 云端规划展开计划卡到体检按钮首次可见，再到真实云端三行裁决与故障关闭；Meta 读取通道为合成夹具，未写真实 Meta。",
+    "• 生产 Worker e170f6d2-41e8-4b90-98aa-e08864423ed0（控制 29 项）。真实生产临时 QA 199/199、0 失败、41309ms，专用卡已作废；新增检查覆盖真实公开投影、生产逐项 oracle、出站仅布尔计数、回包只三行码且 no-store、额外字段与矛盾关系 400、错机 UNBOUND、解绑/永久作废即时拒绝及坏回包关闭。成品 output/fb-workbench-v3.39.0.zip：167 文件、1,642,254 字节、SHA-256 480407cdbab6ad1ad6e8257e24a3d3d261fd4a0b87dcace96bc6da05682a1df9；CRC 无坏条，私有引擎、授权服务源码、测试、报告与生产密钥不入包。",
+    "• 边界与回滚：只迁开跑前体检的满足/阻断/未知归因、固定码与三行结论；Boolean、计数与模式仍是到自有 Worker 的业务证据，不是匿名化证明。实际账单/主页/像素读取、6 秒超时、展示、重建判断与 Meta 写入仍在扩展；本版不等同总控台全模块或五核心整体迁完。旧 v3.38.0 扩展不调用第 29 项，可与新 Worker 共存；新扩展遇旧 Worker、缺客户端或云端异常失败关闭为未判定，不回退本地规则。完整回退用 v3.38.0 成品与 Worker c0de5824-a5b4-4429-83b1-a629153fe9f4。"
   ]
 }
