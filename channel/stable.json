@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.32.0",
-  "published_at": "2026-12-20T02:47:26Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.32.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.32.0/fb-workbench-v3.32.0.zip",
-  "sha256": "6208122b298f6e089ed0aa51dd7fbfe4eece87c72b21cf318c33904ea551895c",
-  "size": 1622027,
+  "version": "3.33.0",
+  "published_at": "2026-12-20T03:24:02Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.33.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.33.0/fb-workbench-v3.33.0.zip",
+  "sha256": "d273bda4ee8e27e91c6982baa698610676a9863c1fe79e3cb63645d5c75c350a",
+  "size": 1624878,
   "notes": [
-    "天枢 v3.32.0 · 账号资产粘贴判重交由云端私有规则，原始编号与卡面只留本机",
-    "• POST /api/v1/core/control 新增第 22 项 assets.pasteDedupe.plan（模型 zenith-asset-paste-dedupe-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎决定粘贴行属于普通新增、ID/名称卡尾号已存在、粘贴内重复、疑似编号抄错或无法识别，并给出配对引用与计数。",
-    "• 公开 ZenithAssetPasteDedupe 只投影有界键元数据、验形回包并回填原始行，不含重复判定词表、尾号匹配或优先级。本机把原始键映射为本次有效的匿名标签 k0/k1/…；最多 10000 条资产与 5000 条粘贴行，仅上送资产/粘贴行引用、ID/名称标签及 tokens。编号原文、账户名、卡号/尾号、令牌、Cookie、未知字段不出站；抽象标签不是匿名化保证。",
-    "• 09 弹窗删除本地 pasteDedupe 判定；粘贴后正在投递且尚未完成云端裁决的新增项不提前并入资产列表或判重清单。成功后按云端类型、配对引用与计数补卡并展示差异；正常新增/可疑新增分别保留。缺客户端、拒绝、断网、超时或坏回包清空粘贴派生新增、清单与旧计数，原始输入保留，失败关闭不本地猜；授权拒绝清已有粘贴派生资料，不写真实广告账户。",
-    "• 验收：公开客户端 24/24、私有引擎 6/6（111 次符号分类）、控制客户端 12/12（22 项）、真实本地 Worker/D1 后端 357/357；旧资产粘贴回归通过，160 个发行文件安全检查与静态体检通过。真实 Chromium 扩展源码与成品 ZIP 独立解压全链各 31/31（0 失败）。",
-    "• 生产 Worker e1a2587a-b156-4a96-8f04-8883a044322f（控制 22 项）；真实生产临时 QA 153/153、0 失败，专用卡已永久作废。成品 output/fb-workbench-v3.32.0.zip：160 文件、1,622,027 字节，SHA-256 6208122b298f6e089ed0aa51dd7fbfe4eece87c72b21cf318c33904ea551895c；CRC 无坏条，私有引擎、测试与报告不入包。",
-    "• 边界与回滚：本轮只迁粘贴判重的逐条分类、配对与计数，不是整个资产模块或五核心全部迁完；真实 Graph/GQL 读取、补卡、页面跳转与清空快照仍在本机，匿名键关系、元数据与计数会到自有 Worker。服务端为加法变更，无新表；旧 v3.31.0 扩展不调用新操作，可与新 Worker 共存。完整回退用 v3.31.0 扩展与 Worker 0aae0cdc-d297-4e96-aad5-68983ecbeeaf，同时失去本项。"
+    "天枢 v3.33.0 · BM 合作共享结局交由云端裁决，原始回执与资产资料只留本机",
+    "• POST /api/v1/core/control 新增第 23 项 bm.partnerShare.classify（模型 zenith-partner-share-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎按后台四态回执统一给出展示类别、语气、是否可重试、展示布尔与汇总，旧式观察保留原布尔兜底且不升格成功。云端不执行 Meta 共享。",
+    "• 公开 ZenithPartnerShare 只做白名单投影、验形与本机原行回填，不含裁决规则。单批最多 5000 行，只上送 r0… 匿名引用、受限 state、五个布尔观察及 total/confirmed/pending/unconfirmed/rejected 五项报告计数；资产类型、名称、编号、目标 BM、URL、令牌、Cookie、错误/详情/消息和未知字段不出站，回包仅类别与汇总且 no-store。实际观察与计数仍到自有 Worker，不宣称匿名化。",
+    "• 10 弹窗删除本地按回执猜成功/重试的规则，等待云端后按类别/语气/retryable 和汇总渲染；重试只重发云端可重试的原批次项。缺客户端、拒绝、断网、超时或坏回包隐藏旧成功卡与重试，明确已发出但结果未判定，不猜成功或失败、不本地兜底；解绑/作废进入清证锁页并保留源资产选择。实际 Graph/Relay 读写、回执采集与任务许可仍在本机。",
+    "• 验收：公开客户端 12/12、私有引擎 6/6、控制客户端 12/12（23 项）、真实本地 Worker/D1 后端 367/367；旧弹窗云端专项 82/82，161 个发行文件安全检查与静态体检通过。真实 Chromium 扩展源码与成品 ZIP 独立解压全链各 25/25（0 失败）；后台分享回执为合成夹具，未写真实 Meta 资产。",
+    "• 生产 Worker e31f849e-91a1-4441-80d5-98e4b9594cfb（控制 23 项）；真实生产临时 QA 159/159、0 失败，专用卡已永久作废。成品 output/fb-workbench-v3.33.0.zip：161 文件、1,624,878 字节，SHA-256 d273bda4ee8e27e91c6982baa698610676a9863c1fe79e3cb63645d5c75c350a；CRC 无坏条，私有引擎、测试与报告不入包。",
+    "• 边界与回滚：本轮只迁合作共享结局展示、重试资格与汇总，不是真实 Meta 写入、BM 全模块或五核心整体迁完；回执/报告真实性仍由可信后台负责，云端验形并将汇总口径作为裁决。服务端为加法变更，无新表；旧 v3.32.0 扩展不调用第 23 项，可与新 Worker 共存。完整回退用 v3.32.0 扩展与 Worker e1a2587a-b156-4a96-8f04-8883a044322f，同时失去本项。"
   ]
 }
