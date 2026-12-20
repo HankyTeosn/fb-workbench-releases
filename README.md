@@ -12,12 +12,12 @@
 
 ## 首次安装：扩展与 Windows 原生授权助手
 
-免费功能只需要扩展；激活专业版还需要 Windows 原生授权助手。它们是两个独立安装项，均从 [最新 Release](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest) 的 **Assets** 下载：
+免费功能只需要扩展；激活专业版还需要 Windows 原生授权助手。扩展与授权助手是两个组件，均从 [最新 Release](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest) 的 **Assets** 下载：
 
-| 附件 | 用途 | 当前版本校验（v3.47.0） |
+| 附件 | 用途 | 当前版本校验（v3.47.1） |
 |---|---|---|
-| `fb-workbench-v3.47.0.zip` | 天枢扩展包，后续也从这里更新 | 1,674,632 字节；SHA-256 `91fdf4fd3a3a82af3ff7516a61c5eff0e2ae6fdf4db528a18e40e64243d7d92f` |
-| `zenith-auth-host-win64.zip` | Windows 10/11 原生授权助手（v1.1.0）：计算本机机器码，并用当前用户 DPAPI 加密保管授权恢复凭据 | 230,536 字节；SHA-256 `bd4875e78aa38770594283d0f398aad163223ff204ba9886b11fa895d822b8e9` |
+| `fb-workbench-v3.47.1.zip` | 天枢扩展包，后续也从这里更新 | 1,674,632 字节；SHA-256 `615ed4f7326e288ae03d736fb5891a301bef9265c35701e129ce2507b9676e82` |
+| `zenith-auth-host-win64.zip` | Windows 10/11 原生授权助手（v1.2.0）：计算本机机器码，并用当前用户 DPAPI 加密保管授权恢复凭据 | 230,695 字节；SHA-256 `2a6f9de1d515beed83031d9682007e6ab171f0f4ad89b34ff6321959a9a9e901` |
 
 ### 安装原生授权助手
 
@@ -25,13 +25,13 @@
 2. 双击解压目录中的 `安装.bat`，看到安装成功后，完全关闭并重新启动浏览器。
 3. 打开扩展的授权页，确认可显示「本机机器码」，用「复制」将机器码发给管理员办卡或换机。该机器码与这台设备绑定。
 4. 重装或换机时先按客服指引处理原设备绑定，再在新机安装助手并激活。仅更新扩展且不使用自动恢复时无需重装助手。
-5. **v3.26.0 跨浏览器/重装自动恢复需同时更新助手到 v1.1.0**：退出浏览器，完整解压新版 `zenith-auth-host-win64.zip`，双击「安装.bat」覆盖旧版，再启动浏览器。已有有效授权的旧用户首次启动会自动把原浏览器中有效的签名许可证交给助手，经当前 Windows 用户 DPAPI 加密备份；无需重新购买或输入卡密。同机新建浏览器配置或重装扩展后，助手把凭据交回扩展，扩展先验签、核对本机机器码，再在线询问授权服务，通过后才恢复专业版。
+5. **v1.2.0 原生授权助手补齐 Microsoft Edge 与 Brave 的注册表登记**：退出浏览器，完整解压新版 `zenith-auth-host-win64.zip`，双击「安装.bat」覆盖旧版，再启动浏览器。只用 Chrome 的旧版也可升级；升级不删除本机恢复文件。已有有效授权的旧用户首次启动会自动把原浏览器中有效的签名许可证交给助手，经当前 Windows 用户 DPAPI 加密备份；无需重新购买或输入卡密。同机新建浏览器配置或重装扩展后，助手把凭据交回扩展，扩展先验签、核对本机机器码，再在线询问授权服务，通过后才恢复专业版。
 
 安装脚本只写当前用户目录（`%LOCALAPPDATA%\ZenithAuth`）和浏览器原生消息注册表项，不需要管理员权限。v1.1.0 助手负责计算设备机器码，并用 Windows 当前用户的 DPAPI 加密保管续存授权所需的签名许可证；恢复文件为 `%LOCALAPPDATA%\ZenithAuth\license-recovery.dpapi`。不保存输入过的卡密，不联网、不做授权判定，也不包含付费计算。云端权威模式下不下发本地核心密钥，只保管并恢复签名许可证；是否有效由扩展验签、核对本机机器码并在线询问授权服务决定。换机、服务端撤销或到期不会靠旧恢复件绕过。卸载脚本保留恢复文件供重装恢复，服务端撤销后扩展在下一次核验时自动清除该备份。助手目前未做代码签名，Windows SmartScreen 可能弹出提示。
 
 ### 安装扩展
 
-1. 完整解压 `fb-workbench-v3.47.0.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
+1. 完整解压 `fb-workbench-v3.47.1.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
 2. 在 Chrome 或 Chromium 兼容浏览器打开 `chrome://extensions`，开启「开发者模式」。
 3. 点「加载已解压的扩展程序」，选择含 `manifest.json` 的目录。
 4. 如果中文 Windows 自带解压后的文件中文名显示异常，请用支持 UTF-8 文件名的方式解压；Chrome 不能读带 `_` 开头条目的目录（`_locales` 除外），也不支持直接安装拖入的 zip。
@@ -60,8 +60,8 @@
 `channel/stable.json` 的 `sha256` 与 `size` 对应发布包。Windows PowerShell：
 
 ```powershell
-Get-FileHash .\fb-workbench-v3.47.0.zip -Algorithm SHA256
-(Get-Item .\fb-workbench-v3.47.0.zip).Length
+Get-FileHash .\fb-workbench-v3.47.1.zip -Algorithm SHA256
+(Get-Item .\fb-workbench-v3.47.1.zip).Length
 ```
 
 两个值都要和发布页 / 版本清单一致。不要使用来历不明、版本号更高或校验不符的包。
