@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.30.0",
-  "published_at": "2026-12-20T01:31:20Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.30.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.30.0/fb-workbench-v3.30.0.zip",
-  "sha256": "072a13d299ddc975f13e36a1ce6d442dcf2d313e5b3014c66b12e3f157fffa5e",
-  "size": 1616479,
+  "version": "3.31.0",
+  "published_at": "2026-12-20T02:06:35Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.31.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.31.0/fb-workbench-v3.31.0.zip",
+  "sha256": "901de0247d5bbac465fb007e6fc1206fd9e8fde049a0e053a6a09ec520f86822",
+  "size": 1619643,
   "notes": [
-    "天枢 v3.30.0 · 绑卡输入自检迁云端，原始卡面仍只留本机",
-    "• POST /api/v1/core/control 新增第 20 项 billing.cards.check（模型 zenith-billing-cardcheck-v1）。私有规则按每张卡的匿名事实给出问题码、必要数值及先后顺序：号长、Luhn、安全码位数、有效期格式/已过期/过远、与前卡重复。每次实时核验许可证、机器、卡状态、计划、有效期与撤销。",
-    "• 公开 ZenithBillingCardCheck 仅在本机读取卡面并投影卡片引用、位数、Luhn 结果、是否 Amex、CVV 位数、有效期状态和匿名重复组，不含规则或答案；回包只验形，却按本机原始尾号/有效期排版问题。卡号、有效期、CVV、尾号、户名、令牌、Cookie 不上送。",
-    "• 07 弹窗删除本地 Luhn、位数、有效期和重复判定规则。有问题时展示云端问题并保留输入；空问题集才进入既有云端配对计划。缺客户端、断网、拒绝、超时或坏回包失败关闭，无本地替代；拒绝不再误报成普通网络故障，不创建任务票或发起支付写。",
-    "• 验收：公开客户端 62 项、私有引擎 8 项（216 组策略）、控制客户端 12 项、真实本地 Worker/D1 后端 338 项。真实 Chromium 扩展源码与最终 ZIP 独立解压各 24/24；旧已用卡真实链在最终 ZIP 复跑 21/21。旧绑卡编排 219、并发 29、解析 120 项通过；全部 158 个发行文件安全检查通过。",
-    "• 成品 output/fb-workbench-v3.30.0.zip：158 文件、1,616,479 字节，SHA-256 072a13d299ddc975f13e36a1ce6d442dcf2d313e5b3014c66b12e3f157fffa5e。生产 Worker 20bb8c4b-a94c-4aa7-99da-ff2960e55da1，控制操作共 20 项；真实生产临时 QA 142/142（专用卡已作废）。",
-    "• 边界与升级：只迁输入预检裁决，不是绑卡全链或五核心全部迁完；实际提交、Meta 鉴权、账单页和写任务门禁仍在既有边界。过期/过远由本机时钟形成事实，云端不独立核验真实卡号、Luhn 或时间。匿名引用/标签不是加密，有界观测、问题与计数仍到自有 Worker；旧 v3.29.0 扩展不调用第 20 项，可与新 Worker 共存。完整回退用 v3.29.0 扩展与 Worker 88ae55bc-d92e-4363-a9e3-2e60e14667a7，同时失去本项云端预检。"
+    "天枢 v3.31.0 · 总控台重命名计划迁云端，真实名称与编辑参数仍属业务数据",
+    "• POST /api/v1/core/control 新增第 21 项 console.rename.plan（模型 zenith-console-rename-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎按当前名称与精确/前缀/后缀/替换参数决定候选新名与发生变化的匿名引用，未知或畸形输入拒绝。",
+    "• 公开 ZenithConsoleRename 只做有界投影、输入输出验形和回填：最多 500 项，当前名称 ≤256 字符、编辑参数 ≤128、候选名 ≤32768；仅上送参数与 r0… 引用及当前名称。广告系列/账户编号、指标、令牌、Cookie、支付卡资料不出站；当前名称与编辑文本会到自有 Worker，不宣称匿名化。候选名公式只留服务端，私有引擎不入发行包。",
+    "• 总控台预览与实际重命名等待云端计划并只使用返回的候选；旧本地 computeRenameUpdates 已改为抛错桩。预览用代次与数据签名防旧回包；确认时重新请求并核对表单、选择、层级和数据未变，零更新不改名。缺客户端、拒绝、断网、超时或坏回包不改名，授权拒绝走既有锁页清证；实际 Meta 写入与回执仍在本机。",
+    "• 验收：公开客户端 8 项、私有引擎 4 项（含百轮随机对账）、控制客户端 12 项（21 操作）、真实本地 Worker/D1 后端 346 项；旧总控台回归 88 项。真实 Chromium 扩展源码与最终 ZIP 独立解压各 66/66；159 个发行文件安全检查与静态体检通过。",
+    "• 成品 output/fb-workbench-v3.31.0.zip：159 文件、1,619,643 字节，SHA-256 901de0247d5bbac465fb007e6fc1206fd9e8fde049a0e053a6a09ec520f86822。生产 Worker 0aae0cdc-d297-4e96-aad5-68983ecbeeaf，控制 21 项；真实生产临时 QA 147/147（专用卡已作废）。",
+    "• 边界与回滚：本轮只迁候选名称与变更集合的计算，不是 Meta 重命名执行、总控台整体或五核心全部迁完；真实写入及撤销仍走既有页面/回执边界。结果不回传原始编号，云端不保存原始名称或编辑文本（审计只记条数摘要）。旧 v3.30.0 扩展可与新 Worker 共存；完整回退用 v3.30.0 扩展与 Worker 20bb8c4b-a94c-4aa7-99da-ff2960e55da1，同时失去本项。"
   ]
 }
