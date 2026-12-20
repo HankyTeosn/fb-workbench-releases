@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.37.0",
-  "published_at": "2026-12-20T05:46:30Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.37.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.37.0/fb-workbench-v3.37.0.zip",
-  "sha256": "b71802b4e7e22b98f752c63da7ca64283d3a28bc14a9c0878b1b37fa65b77ee1",
-  "size": 1635954,
+  "version": "3.38.0",
+  "published_at": "2026-12-20T06:26:28Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.38.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.38.0/fb-workbench-v3.38.0.zip",
+  "sha256": "33a833284d92d2c4be847ae1c2bcbe5b658978b6b2420050d8e1f3665699346e",
+  "size": 1638626,
   "notes": [
-    "天枢 v3.37.0 · 账号资产账单补卡合并由云端私有规则选定 donor 与临时分组，原始账户、卡面与额度只留本机",
-    "• POST /api/v1/core/control 新增第 27 项 assets.billingMerge.plan（模型 zenith-asset-billing-merge-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎从账号行与账单行选定补卡、额度、名称 donor 并返回临时分组，不改账户名、卡资料或原始金额，也不执行 Meta 操作。无新 D1 表，审计只记条数、机器、操作与请求号。",
-    "• 公开 ZenithAssetBillingMerge 只投影每行匿名引用/临时组和六个存在性布尔，严格验形后按云端引用回填；单批最多 40,000 行与 40,000 个独立组，不自动建传输。原始账户名、广告编号、卡组织、尾号、额度金额、余额及未知字段不出站，私有规则不入包。",
-    "• 09 弹窗加载公开合并客户端，删除旧同步 mergeBillingFallback 本地补卡、额度、名称、行排序与年龄/额度合并链；首次规范化、云端状态定稿、共享缓存补回、账单合并与页面加载统一等待真实云端裁决，只按云端 donor 引用覆盖原行，保留原始卡号和数值字段用于本地展示。",
-    "• 缺公开客户端、NO_CREDENTIAL、云端拒绝、断网、超时或坏响应时保留原行但撤下旧派生与是否已补卡提示，明示云端未完成，不回退旧本地合并规则、不拿临时资料冒充成功；授权失败刷新门禁。",
-    "• 验收：公开客户端与私有引擎合并专项 15 passed、控制客户端 12/12（27 项）；真实本地 Worker/D1 后端 416/416，生产临时 QA 184/184。旧上户体检/重建确认与删除归因界面专项回归通过；165 个发行文件安全检查与静态体检通过。",
-    "• 真实 Chromium 扩展源码与最终 ZIP 独立解压全链各 29/29（0 失败，约 9.5 秒）：真实本地 Worker 收到匿名观察并选择 donor 引用，弹窗按引用补齐缺失卡/额度与名称，敏感原值不出站；实际 GQL 补卡与 Meta 写入通道为合成夹具，没有写真实 Meta。",
-    "• 生产 Worker a76ed53e-97c4-47e7-83db-700ea3f85a6d（控制 27 项）。成品 output/fb-workbench-v3.37.0.zip：165 文件、1,635,954 字节、SHA-256 b71802b4e7e22b98f752c63da7ca64283d3a28bc14a9c0878b1b37fa65b77ee1；CRC 无坏条，私有引擎、服务端源码、测试、报告与密钥不入包。",
-    "• 边界与回滚：只迁补卡 donor 选择、分组与回填规则，实际读取/填写/提交仍在本机；账号行六键存在性观察和待匹配额度是到自有 Worker 的业务证据，不构成匿名化保证。旧 v3.36.0 扩展不调用第 27 项，可与新 Worker 共存；完整回退用 v3.36.0 成品与 Worker d9239c6c-7490-4275-89bf-4f7ff5bbaa92。"
+    "天枢 v3.38.0 · 绑卡后回账由云端私有规则裁决，卡尾号与账单原始回执只留本机",
+    "• POST /api/v1/core/control 新增第 28 项 billing.bind.settle.classify（模型 zenith-billing-settle-outcome-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎只从有界观察判定回执是否可用、bound/unbound/unknown 与是否 mismatch。无新 D1 表，审计只记既有摘要与条数，不存原始账单或 GraphQL 回执。",
+    "• 公开 ZenithBillingSettle（12/core/billing-settle-outcome-client.js）只做两种本机投影：账单页给 source/method(三态)/targetWanted/observedTail/targetMatched；GraphQL 给 source/cardListed/observedTail/emptyFlag/accountExists/targetWanted/targetMatched。二者均为布尔或固定枚举，不自动建传输；validatePayload 严格验形与关系，validateResult 只验四字段与枚举，分类规则仅在服务端私有引擎。",
+    "• 07 弹窗加载公开回账客户端。settleAccount 的 toState 改异步，页面首次观察、等待后重读与 GraphQL 兜底都先等真实云端裁决：只有云端 usable=true 且 state=bound 才回填绑定，mismatch 由云端布尔决定并附本地展示尾号；unbound/unknown 按云端状态处理。实际只读 findAccount/cardLookup、保存回执 verified:false 后的等待次数、重试节奏、页面写入与任务票仍在本机。",
+    "• 缺公开模块、NO_CREDENTIAL、授权拒绝、断网、超时或坏包时，不把未读到当没绑上，不把 GraphQL 原始尾号当本地权威，不记成功也不误记失败；返回“云端绑卡回执判定未完成”，保留卡与户待核实、卡继续暂留，撤销/解绑等授权失败另由门禁复核。",
+    "• 验收：公开回账客户端 16 passed、私有引擎 19 passed（另 43 组穷举观察）、控制客户端 12/12（28 项）、绑定旧测 219/219、并发 29/29、新回账界面专项 78/78；真实本地 Worker/D1 后端 433/433、0 失败、52.3 秒。真实 Chromium 扩展源码与成品 ZIP 独立解压各 29/29、0 失败（约 22 秒），覆盖命中记成功、别的尾号待核实不记成功、5 次页读不清后 GraphQL 云端裁决、503 故障关闭与永久作废 REVOKED；166 个发行文件安全检查与静态体检通过。页面卡写入/GraphQL 读数为合成通道夹具，云端裁决、任务签发/回执与真实 HTTPS 为本地 Worker，不声称真实 Meta 绑卡。",
+    "• 生产 Worker c0de5824-a5b4-4429-83b1-a629153fe9f4（控制 28 项）。真实生产临时 QA 191/191、0 失败、约 31.9 秒，专用卡已作废。成品 output/fb-workbench-v3.38.0.zip：166 文件、1,638,626 字节、SHA-256 33a833284d92d2c4be847ae1c2bcbe5b658978b6b2420050d8e1f3665699346e；CRC 无坏条，私有引擎、授权服务源码、测试、报告与密钥不入包。",
+    "• 边界与回滚：只迁回账观察的权威归因与状态/不匹配结论，不是实际 Meta 绑卡、保存、页面/GraphQL 读取或全部绑卡流程迁云；布尔观察与目标是否命中仍是到自有 Worker 的业务证据。旧 v3.37.0 扩展不调用第 28 项，可与新 Worker 共存；新扩展遇旧 Worker 失败关闭为待核实，不回退本地规则。完整回退用 v3.37.0 成品与 Worker a76ed53e-97c4-47e7-83db-700ea3f85a6d。"
   ]
 }
