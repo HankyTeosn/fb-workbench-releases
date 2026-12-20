@@ -1,22 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.28.0",
-  "published_at": "2026-12-20T00:30:14Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.28.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.28.0/fb-workbench-v3.28.0.zip",
-  "sha256": "16b628c41793c1c8bf809a1e0d6345e56999288e1f6b8cef421382af8c58aa6b",
-  "size": 1611525,
+  "version": "3.29.0",
+  "published_at": "2026-12-20T01:01:16Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.29.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.29.0/fb-workbench-v3.29.0.zip",
+  "sha256": "da25e7e0e75c632cc3325dafe3c3376aec6ef57718c4f75cbef8bc4b7c7c2ca7",
+  "size": 1613813,
   "notes": [
-    "天枢 Zenith v3.28.0 · BM 像素分配逐条结局与重试判断由云端权威裁决",
-    "• 生产控制面新增 bm.pixelAssign.classify（模型 zenith-pixel-outcome-v1），控制操作共 18 项；无新 D1 表。每次调用实时核验许可证、设备绑定、卡状态、计划、有效期和撤销，审计只记操作名与裁决条数等摘要。",
-    "• 服务端私有规则决定预览的可分配/已关联/需管理员/跨 BM/未知，以及正式的新授权/已关联/已发未确认/失败；仅正式失败或未确认可重试，计数由同一批结果产生。未知决策或畸形状态不猜。",
-    "• 公开 ZenithPixelOutcome 每批至多 5000 行，只投影批次引用和 dry/ok/already/sent/confirmed/readable/decision 八项脱敏状态事实并验形。原像素/账户编号与名称、接口错误原文、Cookie、令牌、卡资料不上送；有界状态事实会到自有 Worker，不是匿名化保证。",
-    "• 10 弹窗预检或收齐正式结果后等待云端逐条状态，再回填本机原行与显示；徽标、计数、失败重试只认云端。缺客户端、拒绝、超时、坏回包失败关闭，不展示本地替代结局；已发生的写入不撤销，回执未送达仍不自动重跑。",
-    "• 像素正式写入仍按既有 bm.tools.run 200 条内分批先票后写，并按 attempted 真实尝试结算回执；预检只读不加票。本次没有把真实 Meta 写入迁到云端，也没有完成五核心全部云端迁移。",
-    "• 验收：公开结局客户端 5 组通过、私有引擎通过、控制客户端 12、弹窗门禁 27、旧像素回归 171；本地真后端 320/320。真实 Chromium 扩展与成品 ZIP 独立解压全链各 38/38，验证 202 组合 200+2 两批真票、回执 attempted 3+1、一次云端整批裁决、隐私白名单与撤权失败关闭；Meta 像素/Graph 为本地夹具。",
-    "• 生产 Worker 997e6dfd-e9fb-46ed-af53-7f3be727b65c；真实生产临时 QA 132/132、0 失败、37939ms、专用卡已作废。静态检查与打包安全 156 文件通过，私有引擎、测试和报告不入包。",
-    "• 成品 output/fb-workbench-v3.28.0.zip：156 文件、1,611,525 字节，SHA-256 16b628c41793c1c8bf809a1e0d6345e56999288e1f6b8cef421382af8c58aa6b；CRC 无坏条。",
-    "• 边界与回滚：v3.27.0 旧扩展可与新 Worker 共存，但无本版结局迁云；新入口用 v3.28.0。完整回到旧栈配回 v3.27.0 扩展与 Worker 7b03387d-9022-496e-a221-0fc321854132，会同时失去像素结局与选对象新操作。无 D1 迁移。详见 docs/redesign/BM像素分配结局云端裁决-v3.28.0-验收与边界.md。"
+    "天枢 v3.29.0 · 绑卡“对照已用卡”识别迁云端",
+    "• POST /api/v1/core/control 新增第 19 项 billing.cards.used.classify（模型 zenith-billing-used-v1）。服务端按抽象标签关系裁决保留、已用、重复歧义与观察数；每次实时核验许可证、设备、卡状态、计划、有效期及撤销。无新 D1 表，审计只留操作名、条数与通用摘要。",
+    "• 公开客户端 ZenithBillingUsed 在本机把观察到的四位尾号映射成仅本次调用有效的 k0/k1… 标签，只上送卡片引用/抽象标签及观察标签集合；原始卡号、有效期、CVV、真实尾号、户名/邮箱/令牌/Cookie 不出站。返回只验形并按引用恢复本机原对象与原始尾号，客户端不含私有命中规则。",
+    "• 07 弹窗删除旧本地 pickUnusedCards：保留/删除、重复尾号保留和计数来自云端；正常对照回填原卡全文，重复尾号歧义不删卡。缺客户端、拒绝、断网或坏回包失败关闭：清已用/剩余派生展示，保留原始待绑卡输入，不本地猜、不回退旧算法。",
+    "• 验收：公开客户端 28 项、私有引擎 7 项（173 次分类）、控制客户端 12 项、真实本地 Worker/D1 后端 329 项；真实 Chromium 扩展源码与成品 ZIP 独立解压各 21/21。生产临时 QA 137 项（专用卡已作废），含 oracle 对账、敏感零回显、额外字段拒绝、错机 UNBOUND 与撤权 REVOKED。旧绑卡编排 219 项、并发 29 项、计划预览 16 项通过。",
+    "• 扩展成品 output/fb-workbench-v3.29.0.zip：157 文件、1,613,813 字节，SHA-256 da25e7e0e75c632cc3325dafe3c3376aec6ef57718c4f75cbef8bc4b7c7c2ca7。生产 Worker 88ae55bc-d92e-4363-a9e3-2e60e14667a7，控制操作共 19 项。",
+    "• 边界与升级：仅迁“已用卡识别”结果，不改实际绑卡/写任务、Meta 表单或账单页读取，不是五核心整体迁完。抽象标签只保护原始卡资料不出站，不是密码学匿名化；有界标签关系与计数仍到自有 Worker。旧 v3.28.0 扩展不调用第 19 项，可与新 Worker 共存；完整回退用 v3.28.0 扩展与 Worker 997e6dfd-e9fb-46ed-af53-7f3be727b65c，同时失去本项能力。"
   ]
 }
