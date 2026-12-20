@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.31.0",
-  "published_at": "2026-12-20T02:06:35Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.31.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.31.0/fb-workbench-v3.31.0.zip",
-  "sha256": "901de0247d5bbac465fb007e6fc1206fd9e8fde049a0e053a6a09ec520f86822",
-  "size": 1619643,
+  "version": "3.32.0",
+  "published_at": "2026-12-20T02:47:26Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.32.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.32.0/fb-workbench-v3.32.0.zip",
+  "sha256": "6208122b298f6e089ed0aa51dd7fbfe4eece87c72b21cf318c33904ea551895c",
+  "size": 1622027,
   "notes": [
-    "天枢 v3.31.0 · 总控台重命名计划迁云端，真实名称与编辑参数仍属业务数据",
-    "• POST /api/v1/core/control 新增第 21 项 console.rename.plan（模型 zenith-console-rename-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎按当前名称与精确/前缀/后缀/替换参数决定候选新名与发生变化的匿名引用，未知或畸形输入拒绝。",
-    "• 公开 ZenithConsoleRename 只做有界投影、输入输出验形和回填：最多 500 项，当前名称 ≤256 字符、编辑参数 ≤128、候选名 ≤32768；仅上送参数与 r0… 引用及当前名称。广告系列/账户编号、指标、令牌、Cookie、支付卡资料不出站；当前名称与编辑文本会到自有 Worker，不宣称匿名化。候选名公式只留服务端，私有引擎不入发行包。",
-    "• 总控台预览与实际重命名等待云端计划并只使用返回的候选；旧本地 computeRenameUpdates 已改为抛错桩。预览用代次与数据签名防旧回包；确认时重新请求并核对表单、选择、层级和数据未变，零更新不改名。缺客户端、拒绝、断网、超时或坏回包不改名，授权拒绝走既有锁页清证；实际 Meta 写入与回执仍在本机。",
-    "• 验收：公开客户端 8 项、私有引擎 4 项（含百轮随机对账）、控制客户端 12 项（21 操作）、真实本地 Worker/D1 后端 346 项；旧总控台回归 88 项。真实 Chromium 扩展源码与最终 ZIP 独立解压各 66/66；159 个发行文件安全检查与静态体检通过。",
-    "• 成品 output/fb-workbench-v3.31.0.zip：159 文件、1,619,643 字节，SHA-256 901de0247d5bbac465fb007e6fc1206fd9e8fde049a0e053a6a09ec520f86822。生产 Worker 0aae0cdc-d297-4e96-aad5-68983ecbeeaf，控制 21 项；真实生产临时 QA 147/147（专用卡已作废）。",
-    "• 边界与回滚：本轮只迁候选名称与变更集合的计算，不是 Meta 重命名执行、总控台整体或五核心全部迁完；真实写入及撤销仍走既有页面/回执边界。结果不回传原始编号，云端不保存原始名称或编辑文本（审计只记条数摘要）。旧 v3.30.0 扩展可与新 Worker 共存；完整回退用 v3.30.0 扩展与 Worker 20bb8c4b-a94c-4aa7-99da-ff2960e55da1，同时失去本项。"
+    "天枢 v3.32.0 · 账号资产粘贴判重交由云端私有规则，原始编号与卡面只留本机",
+    "• POST /api/v1/core/control 新增第 22 项 assets.pasteDedupe.plan（模型 zenith-asset-paste-dedupe-v1）。每次实时核验许可证、机器、卡状态、计划、有效期与撤销；私有引擎决定粘贴行属于普通新增、ID/名称卡尾号已存在、粘贴内重复、疑似编号抄错或无法识别，并给出配对引用与计数。",
+    "• 公开 ZenithAssetPasteDedupe 只投影有界键元数据、验形回包并回填原始行，不含重复判定词表、尾号匹配或优先级。本机把原始键映射为本次有效的匿名标签 k0/k1/…；最多 10000 条资产与 5000 条粘贴行，仅上送资产/粘贴行引用、ID/名称标签及 tokens。编号原文、账户名、卡号/尾号、令牌、Cookie、未知字段不出站；抽象标签不是匿名化保证。",
+    "• 09 弹窗删除本地 pasteDedupe 判定；粘贴后正在投递且尚未完成云端裁决的新增项不提前并入资产列表或判重清单。成功后按云端类型、配对引用与计数补卡并展示差异；正常新增/可疑新增分别保留。缺客户端、拒绝、断网、超时或坏回包清空粘贴派生新增、清单与旧计数，原始输入保留，失败关闭不本地猜；授权拒绝清已有粘贴派生资料，不写真实广告账户。",
+    "• 验收：公开客户端 24/24、私有引擎 6/6（111 次符号分类）、控制客户端 12/12（22 项）、真实本地 Worker/D1 后端 357/357；旧资产粘贴回归通过，160 个发行文件安全检查与静态体检通过。真实 Chromium 扩展源码与成品 ZIP 独立解压全链各 31/31（0 失败）。",
+    "• 生产 Worker e1a2587a-b156-4a96-8f04-8883a044322f（控制 22 项）；真实生产临时 QA 153/153、0 失败，专用卡已永久作废。成品 output/fb-workbench-v3.32.0.zip：160 文件、1,622,027 字节，SHA-256 6208122b298f6e089ed0aa51dd7fbfe4eece87c72b21cf318c33904ea551895c；CRC 无坏条，私有引擎、测试与报告不入包。",
+    "• 边界与回滚：本轮只迁粘贴判重的逐条分类、配对与计数，不是整个资产模块或五核心全部迁完；真实 Graph/GQL 读取、补卡、页面跳转与清空快照仍在本机，匿名键关系、元数据与计数会到自有 Worker。服务端为加法变更，无新表；旧 v3.31.0 扩展不调用新操作，可与新 Worker 共存。完整回退用 v3.31.0 扩展与 Worker 0aae0cdc-d297-4e96-aad5-68983ecbeeaf，同时失去本项。"
   ]
 }
