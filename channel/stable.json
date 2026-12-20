@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.26.0",
-  "published_at": "2026-12-19T23:32:12Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.26.0",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.26.0/fb-workbench-v3.26.0.zip",
-  "sha256": "d7d928e7f60eb741a59ce42ec7e7bfb6ade64082819b47e7417fb8d406d9859a",
-  "size": 1605580,
+  "version": "3.27.0",
+  "published_at": "2026-12-20T00:01:02Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.27.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.27.0/fb-workbench-v3.27.0.zip",
+  "sha256": "aa82ec81f191db6d9f86675dd8a050b0c27c987fea4c28e33e5860fc58535ea9",
+  "size": 1608995,
   "notes": [
-    "天枢 Zenith v3.26.0 · 同机跨浏览器与重装后的授权自动恢复",
-    "• 原生授权助手升级 v1.1.0：新增 saveRecovery / getRecovery / clearRecovery / recoveryStatus，只用 Windows 当前用户的 DPAPI 加密保管续存授权所需的签名许可证。恢复文件为 %LOCALAPPDATA%\\ZenithAuth\\license-recovery.dpapi，不保存输入过的卡密；不联网、不做授权判定。",
-    "• 扩展后台在激活、续签或已有本地有效授权时自动备份；新浏览器配置或重装扩展首次启动会向本机助手取回凭据，扩展先验签、核对本机机器码，再强制在线 /check。通过后才写回本浏览器，失败不落本地许可证。",
-    "• 离线恢复不落本地、不误删原恢复件；篡改凭据被拒绝；服务端撤销会清本机许可、DPAPI 恢复件与背景状态，下一次启动不复活。旧助手用户更新助手后可由已有有效许可自动回填，无需重新输入卡密。",
-    "• 云端权威模式不下发本地 vk / CEK 信封，恢复的是云端专业版所需的签名许可证；付费算法仍只在服务端私有执行。换机、到期或服务端撤销不能靠旧恢复件绕过。",
-    "• 验收：原生 Rust 单元 70/70、真实跨进程 DPAPI 往返、公开恢复客户端 3/3、离线在线校验 26/26、旧后台恢复回归 38/38；真实 Chromium 多份全新配置＋真实新助手＋本地 Worker/D1 全链 44/44，最终 ZIP 独立解压复跑 44/44。",
-    "• 交付两个包：output/fb-workbench-v3.26.0.zip（154 文件、1,605,580 字节、SHA-256 d7d928e7f60eb741a59ce42ec7e7bfb6ade64082819b47e7417fb8d406d9859a）；output/zenith-auth-host-win64.zip（5 文件、230,536 字节、SHA-256 bd4875e78aa38770594283d0f398aad163223ff204ba9886b11fa895d822b8e9）。首次或升级助手请先退出浏览器，解压新版助手并重新双击安装.bat。",
-    "• 边界与回滚：仅 Windows 当前用户在同一台机器上的浏览器配置间加密恢复；不跨机、不代发卡、不改变生产 Worker 或授权数据库、不使付费算法回本机。撤回扩展至 v3.25.0 会停用自动恢复；卸载新版助手前可恢复旧版助手，服务端撤销状态始终优先。详见 docs/redesign/本机DPAPI授权恢复-v3.26.0-验收与边界.md。"
+    "天枢 Zenith v3.27.0 · 总控台按规则批量选对象由云端权威裁决",
+    "• 生产控制面新增 console.targets.select（模型 zenith-console-targets-v1），控制操作共 17 项。每次调用实时核验许可证、设备绑定、卡状态、计划、有效期和撤销；不新增 D1 表，审计只记操作与数量等摘要，不存指标或规则原文。",
+    "• 总控台按规则批量勾选投放对象，现将命中判定交给服务端私有规则引擎：全部在投、全部暂停（未停用户）、有花费且零转化、高单次成效成本、低购买 ROAS；未知规则不回退本地猜测。",
+    "• 公开 ZenithConsoleTargets 只接受最多 20000 行，投影批次引用与六项白名单对象证据：是否在投、账户是否受限、花费、结果数、单次成效成本、购买 ROAS（实际出站字段为 ref、active、accountBlocked、spend、results、cpr、purchaseRoas），以及规则类型、阈值、最低花费。系列编号与名称、账户信息、令牌、Cookie、洞察原文和未知字段不上送；有界数值指标与规则参数会到自有 Worker。",
+    "• 云端只返回模型名与命中引用列表；公开客户端验形，本机再映射回原有对象并保留已选对象、范围与代次，避免旧请求覆盖新选择。缺客户端、云失败或授权拒绝不执行本地命中规则。",
+    "• 验收：公开目标客户端 12/12、私有引擎 4/4、控制客户端 12/12、真实本地后端 311/311。源码真实 Chromium 扩展与最终 ZIP 独立解压各 55/55（真实本地 Worker/D1、真实弹窗与云端往返；Meta 动作使用本地夹具，未改动真实投放）。生产 Worker 7b03387d-9022-496e-a221-0fc321854132，真实生产临时 QA 127/127（专用卡已作废）。静态检查与打包安全 155 文件通过。",
+    "• 成品 output/fb-workbench-v3.27.0.zip：155 文件、1,608,995 字节，SHA-256 aa82ec81f191db6d9f86675dd8a050b0c27c987fea4c28e33e5860fc58535ea9；CRC 无坏条，私有引擎、测试与报告不入包。",
+    "• 边界与回滚：本轮迁的是批量选对象的命中判定，不是总控台全部逻辑或五核心整体；展示格式、诊断/预算/自动调控的既有流程、人工勾选和 Meta 实际执行仍按既有边界运行。服务端为加法改动，旧扩展不调用新操作；回退扩展至 v3.26.0 时若 Worker 保留新操作仍兼容；若要回到不含该规则的完整旧栈，可配回部署前 Worker 96da66e1-ba99-4889-a2b7-5eb3c0a735d0，但那会同时失去新选对象操作。详见 docs/redesign/总控台选对象云端裁决-v3.27.0-验收与边界.md。"
   ]
 }
