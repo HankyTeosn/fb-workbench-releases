@@ -1,23 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.47.1",
-  "published_at": "2026-12-20T20:52:50Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.47.1",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.47.1/fb-workbench-v3.47.1.zip",
-  "sha256": "615ed4f7326e288ae03d736fb5891a301bef9265c35701e129ce2507b9676e82",
-  "size": 1674632,
+  "version": "3.49.1",
+  "published_at": "2026-12-23T16:49:25Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.1",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.1/fb-workbench-v3.49.1.zip",
+  "sha256": "52edea66eb98f0e31519d11737006ada09e9607da13f0b7182bb418c58870680",
+  "size": 1818684,
   "notes": [
-    "天枢 Zenith v3.47.1：一体安装向导与原生授权助手更新",
-    "一、一个入口安装两个组件",
-    "新的本地发行目录只保留「安装.bat」「安装说明.txt」和内部 payload；先更新原生授权助手，再打开插件安装助手。",
-    "扩展程序仍是原来的插件，不增加业务功能；新增的是开箱安装和工程目录整理。",
-    "二、换浏览器恢复授权",
-    "原生授权助手升至 v1.2.0，补齐 Microsoft Edge 与 Brave 的原生消息注册表登记。",
-    "仍使用当前 Windows 用户的 DPAPI 保护恢复凭据，不保存卡密，不把原始支付资料送到授权助手。",
-    "升级保留恢复文件。此前没生成恢复文件的机器，要先在已有有效授权的旧浏览器启动一次新版助手；直接换全新浏览器或重装后不能凭空恢复旧授权。",
-    "三、目录更清楚",
-    "面向用户的文件只在 dist；版本 zip、助手、历史验收图片及旧包都归 artifacts，不再散落在安装目录。",
-    "构建和发布脚本已改用新的发行与工程目录；本版只修安装、升级和恢复链路，没有改动素材分析或云端裁决。"
-  ]
+    "资产页支持增量刷新。先显示同一身份的近期结果，后台核对变化。遇到限流或不完整名单时保留上次结果并标注状态。",
+    "导入上户集中显示表格摘要、目标账户、主页和像素检查结果。单户与批量操作更容易切换，等待时可查看当前步骤。",
+    "改进总控台切换日期和刷新时的数据一致性，保留全自动调控。操作结果待核实时，请先检查已有记录，避免重复提交。",
+    "修复导出器换表、绑卡重复对照和 BM 切换时旧结果覆盖新内容的问题。",
+    "改进多语言文案、分批导出与专业版授权校验。部分专业功能需要联网，表格文件在本机生成。",
+    "升级请将扩展解压到固定目录，在浏览器扩展管理页重新加载。首次激活专业版或仍在使用旧版助手的用户，请同时安装 Windows 授权助手 1.2.1。"
+  ],
+  "helper_sha256": "a6fa2c981b22836eef5eae1edbde1f6ecec980409ffc8ce410ab0b1a31f6c0fb",
+  "signature": "zrR0SSwdEsST9CLy7rnBJtkyGgkZ5R/2y6VTzdkWAPlbRXiYhHyz1Dlx7AOfNv20p097rzz33qe8fNl8XlhNYQ=="
 }
