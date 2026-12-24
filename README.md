@@ -6,7 +6,11 @@
 - **扩展内检查的版本清单：** [`channel/stable.json`](channel/stable.json)
 - **历史版本**仅保留更新记录。每次新版发布并校验通过后，旧版安装包会自动下架。请从[最新稳定版](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest)下载扩展和授权助手。
 - **开发者 / 仓库：** HankyTeosn
-- **许可：** 自 v3.48.0 起自有代码采用商业许可，历史 MIT 授权保留（随扩展包附 `LICENSE`）
+- **许可与署名**　[天枢用户许可协议](LICENSE) 随扩展包提供。个人开发者为 YXY，产品署名为王老吉团队。
+
+从 v3.49.6 起，统一商业许可适用于随附本许可的扩展及同页配套提供的 Windows 授权助手中有权许可的自有部分。助手 v1.2.1 仍使用原安装包。单独下载助手时也请查阅本页的 [LICENSE](LICENSE)。
+
+天枢曾标示自 v3.48.0 起自有代码采用商业许可。[v3.49.1 的公开标签快照](https://github.com/HankyTeosn/fb-workbench-releases/blob/v3.49.1/LICENSE) 和当时的 README 仍标示 MIT。原 MIT 材料、第三方组件和历史授权保留原有权利。
 
 > 本仓库只分发扩展发行包与原生授权助手安装程序，不存放扩展开发仓库、授权服务源码、客户数据或任何生产密钥。扩展包含运行所需脚本、界面、免费基础算法与云端客户端；部分客户端业务逻辑仍可阅读，云端付费结果与评分规则不以明文随包分发。Release 页面自动附带的 `Source code (zip)`、`Source code (tar.gz)` 仅为 GitHub 自动生成的公开渠道快照，不是扩展或原生助手安装包。
 
@@ -14,9 +18,9 @@
 
 免费功能只需要扩展；激活专业版还需要 Windows 原生授权助手。扩展与授权助手是两个组件，均从 [最新 Release](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest) 的 **Assets** 下载：
 
-| 附件 | 用途 | 当前版本校验（v3.49.5） |
+| 附件 | 用途 | 当前版本校验（v3.49.6） |
 |---|---|---|
-| `fb-workbench-v3.49.5.zip` | 天枢扩展包，后续也从这里更新 | 1,850,448 字节；SHA-256 `a44a356a32c941d3357cb7cf0e8d7827ee5692f80afe87bb6af76e3a43057067` |
+| `fb-workbench-v3.49.6.zip` | 天枢扩展包，后续也从这里更新 | 1,851,461 字节；SHA-256 `d906a91dd9bceed756029219ceb43026e7d995440b78fa17af0ed557689e5c5c` |
 | `zenith-auth-host-win64.zip` | Windows 10/11 原生授权助手（v1.2.1）：计算本机机器码，并用当前用户 DPAPI 加密保管授权恢复凭据 | 232,252 字节；SHA-256 `a6fa2c981b22836eef5eae1edbde1f6ecec980409ffc8ce410ab0b1a31f6c0fb` |
 
 ### 安装原生授权助手
@@ -31,7 +35,7 @@
 
 ### 安装扩展
 
-1. 完整解压 `fb-workbench-v3.49.5.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
+1. 完整解压 `fb-workbench-v3.49.6.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
 2. 在 Chrome 或 Chromium 兼容浏览器打开 `chrome://extensions`，开启「开发者模式」。
 3. 点「加载已解压的扩展程序」，选择含 `manifest.json` 的目录。
 4. 如果中文 Windows 自带解压后的文件中文名显示异常，请用支持 UTF-8 文件名的方式解压；Chrome 不能读带 `_` 开头条目的目录（`_locales` 除外），也不支持直接安装拖入的 zip。
@@ -66,8 +70,8 @@
 `channel/stable.json` 的 `sha256` 与 `size` 对应发布包。Windows PowerShell：
 
 ```powershell
-Get-FileHash .\fb-workbench-v3.49.5.zip -Algorithm SHA256
-(Get-Item .\fb-workbench-v3.49.5.zip).Length
+Get-FileHash .\fb-workbench-v3.49.6.zip -Algorithm SHA256
+(Get-Item .\fb-workbench-v3.49.6.zip).Length
 ```
 
 两个值都要和发布页 / 版本清单一致。不要使用来历不明、版本号更高或校验不符的包。

@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.5",
-  "published_at": "2026-12-24T14:59:28Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.5",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.5/fb-workbench-v3.49.5.zip",
-  "sha256": "a44a356a32c941d3357cb7cf0e8d7827ee5692f80afe87bb6af76e3a43057067",
-  "size": 1850448,
+  "version": "3.49.6",
+  "published_at": "2026-12-24T18:39:24Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.6",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.6/fb-workbench-v3.49.6.zip",
+  "sha256": "d906a91dd9bceed756029219ceb43026e7d995440b78fa17af0ed557689e5c5c",
+  "size": 1851461,
   "notes": [
-    "每 6 小时自动检查稳定版，浏览器启动时如已到期也会检查。后台检查失败时不打断操作。",
-    "发现新版本时，工作台弹窗和侧边栏会显示提示。点击「查看发布页」或关闭提示后，本版本不再提醒。",
-    "保留「关于」页的手动检查和下载，仍由你选择是否更新。安装请解压到原扩展目录后重新加载，授权助手 1.2.1 无需重装。"
+    "统一扩展与同页配套授权助手的商业许可说明。完整条款请查阅扩展包和本次发布标签中的 LICENSE。",
+    "保留历史 MIT 全文、v3.49.1 公开快照的原有权利及第三方声明。已有授权、卡密及使用方式不变。",
+    "Windows 授权助手沿用 1.2.1 原包，已安装的用户无需重装。"
   ],
   "helper_sha256": "a6fa2c981b22836eef5eae1edbde1f6ecec980409ffc8ce410ab0b1a31f6c0fb",
-  "signature": "w8OfhJaUCyLWGeaQu3LtAgoB6q4xqAk/2LDXbXu1ImhMAY9X3QqFFuc4e0/pnc0XocENo258D5ZHGtYQ12HFzw=="
+  "signature": "aW2ZcgYLz6TWvpo1iwkoSFTsZNMW3p36VPJzesUPyn3D+l8OVhEpByn/mhfT5VobIpXjqLy+oaENgN55BWXfMw=="
 }
