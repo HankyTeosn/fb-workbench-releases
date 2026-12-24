@@ -1,19 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.3",
-  "published_at": "2026-12-24T03:02:39Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.3",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.3/fb-workbench-v3.49.3.zip",
-  "sha256": "a1897c0a0d846fac7add349689b9031646bea044f8e785e81b7a80f313fb76da",
-  "size": 1834474,
+  "version": "3.49.4",
+  "published_at": "2026-12-24T09:59:08Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.4",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.4/fb-workbench-v3.49.4.zip",
+  "sha256": "adfef8a857bece43057856d6d401eaff8aeb137bff179799dd2acfa7345a503f",
+  "size": 1847142,
   "notes": [
-    "团队卡支持一张卡在多台设备上激活，共用到期日。激活成功后可查看席位使用情况，已有卡密继续有效。",
-    "授权页按个人版、团队版和六种期限展示激活成功动画，支持系统的减少动态效果设置。",
-    "星轨开放天枢购卡后，授权页会显示「购买天枢卡密」。商店连接失败不影响手动激活或续签。",
-    "总控台优化素材归并、筛选与分页。分析多语言广告时，请先选择要查看的语言版位。",
-    "升级请解压到原扩展目录，在浏览器扩展管理页重新加载。首次激活专业版或仍在使用旧版助手的用户，请同时安装 Windows 授权助手 1.2.1。"
+    "授权页加入动态会员卡。首次激活时展示对应套餐的完整动画，再次打开或续签时保留轻动效，并遵循系统的减少动态效果设置。",
+    "原有卡密继续有效。旧卡缺少原始套餐信息时展示通用卡面，授权状态和到期日仍以验卡结果为准。",
+    "升级请解压到原扩展目录，在浏览器扩展管理页重新加载。已安装 Windows 授权助手 1.2.1 的用户无需重复安装。"
   ],
   "helper_sha256": "a6fa2c981b22836eef5eae1edbde1f6ecec980409ffc8ce410ab0b1a31f6c0fb",
-  "signature": "sHSnRPz5KS+XFdfFbr1FeMXy66KF1CWctWvsEVICXgliiZ9/jKVfzwjpxl8dt2JNYqUfzJct7ienXOFx+Sl2Ug=="
+  "signature": "AGUwUZfAdbaNzB9VMVYJ3pQk9ehcpjvhmfOa+V22zb1dDsW7HhTANoB88SqUljzNbQhlW2CkWWu5oIMStBq6Kg=="
 }
