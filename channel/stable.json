@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.6",
-  "published_at": "2026-12-24T18:39:24Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.6",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.6/fb-workbench-v3.49.6.zip",
-  "sha256": "d906a91dd9bceed756029219ceb43026e7d995440b78fa17af0ed557689e5c5c",
-  "size": 1851461,
+  "version": "3.49.7",
+  "published_at": "2026-12-25T10:45:27Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.7",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.7/fb-workbench-v3.49.7.zip",
+  "sha256": "5dda6f5052be61eb0207dbf384882c96ebb90c1e628812e56e3f4075f79cdf4a",
+  "size": 1854116,
   "notes": [
-    "统一扩展与同页配套授权助手的商业许可说明。完整条款请查阅扩展包和本次发布标签中的 LICENSE。",
-    "保留历史 MIT 全文、v3.49.1 公开快照的原有权利及第三方声明。已有授权、卡密及使用方式不变。",
-    "Windows 授权助手沿用 1.2.1 原包，已安装的用户无需重装。"
+    "在新浏览器或切换广告账户后使用列同步时，如果目标账户的预设信息缺失，天枢会再次查询。预设有多页时会逐页读取。",
+    "确认导入前会检查同名预设，避免重复创建。如果仍未读全，请重新预览。已识别的 JSON 模板无需重新导出。",
+    "请将新版解压到原扩展目录，在浏览器扩展管理页重新加载天枢，再刷新目标广告管理页。已安装的 Windows 授权助手 1.2.1 无需重装。"
   ],
   "helper_sha256": "a6fa2c981b22836eef5eae1edbde1f6ecec980409ffc8ce410ab0b1a31f6c0fb",
-  "signature": "aW2ZcgYLz6TWvpo1iwkoSFTsZNMW3p36VPJzesUPyn3D+l8OVhEpByn/mhfT5VobIpXjqLy+oaENgN55BWXfMw=="
+  "signature": "Zu4Pr/dYoEa7KKHwBiL4mtuCHh+JUT9Nhdpl3UYTPPx/D0koN3zzGDqjxqDXN1LaG4dxUuWzjNTpImSbWNfQrg=="
 }
