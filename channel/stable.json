@@ -1,17 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.10",
-  "published_at": "2026-12-26T08:26:37Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.10",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.10/fb-workbench-v3.49.10.zip",
-  "sha256": "f136cea57a4f22351dcf2190f97e398378ad09c3e1805714c5ae32766caf9125",
-  "size": 1874507,
+  "version": "3.49.11",
+  "signer": "recovery-v1",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.11",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.11/fb-workbench-v3.49.11.zip",
+  "sha256": "7c83d3ecf48085796d1663d28e43b199bfca352bbc9af7e97ec105a733c22170",
+  "size": 1836820,
   "notes": [
-    "上户导入支持同一广告组使用多个商品集。默认按原表逐条保留，换集时可只替换组内指定的商品集。",
-    "浏览器仍在运行旧版、扩展目录已经更新时，更新页和侧栏会提示重新加载。请在任务结束后确认，无需重复下载。",
-    "Windows 助手沿用 1.3.0。更新后请刷新已经打开的广告管理页。"
+    "列同步修复重复请求和错误提示。批量预检失败的账户不会写入，连续两户权限被拒会暂停。已创建的预设可直接到「列」菜单选择。",
+    "单户无法读取设置时，部分标准模板可在中文版广告系列列表页预填。核对列后，点「保存」旁的菜单，选择「存为新预设」。",
+    "BM 合作共享可直接填接收方 BM ID 或设置链接。清单只显示像素、商业素材库、商品目录、公共主页和离线事件集。",
+    "修正像素和素材库的授权参数。只读核对会区分直接共享与接收方可见。若素材库报 #10，请到 Meta 核对权限，无法核实时不会显示已授权。",
+    "BM 邀请改为仅发送，修复待处理列表刷新、分页和重复提交问题。收件人自行查收邮件并接受邀请。默认部分访问、无财务权限。撤销时请核对邀请编号。已移除自动读信、提取邀请链接、自动接受和 32 项邮箱网站访问权限。",
+    "Windows 助手继续沿用 1.3.0。更新后请重新打开天枢侧栏。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "signature": "DqoQGuifMglU7FLY3rgiilQln0qfqtmkBqJ2v6UBV+1QcMNLkX2KnpbHiVJ3yCZGJpiQGy5rDas5W3uOKh33BQ=="
+  "published_at": "2026-12-26T23:19:38Z",
+  "signature": "ZxJW2M8fZs84jeXlucL/Xj38G/9FE/lfU+k0djKhFBytDmYwPF7k93/UKfUUxvPZkJ0k9cKAwYzyYs7kby1ypg=="
 }
