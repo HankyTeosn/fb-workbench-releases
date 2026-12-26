@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.9",
-  "published_at": "2026-12-25T18:20:38Z",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.9",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.9/fb-workbench-v3.49.9.zip",
-  "sha256": "34c24d12a1eb9e0875067fce26765428a41b8caa1474d15ceabbc232355a24d4",
-  "size": 1871870,
+  "version": "3.49.10",
+  "published_at": "2026-12-26T08:26:37Z",
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.10",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.10/fb-workbench-v3.49.10.zip",
+  "sha256": "f136cea57a4f22351dcf2190f97e398378ad09c3e1805714c5ae32766caf9125",
+  "size": 1874507,
   "notes": [
-    "上户导入支持清洗后仍带商品模板的目录广告。可读取目标账户的目录和商品集，统一补齐缺失项或按广告组指定。创建前核对商品集归属，缺失、冲突或无法核实时暂停。",
-    "已有 Windows 助手包 1.3.0 可直接一键更新，无需重装助手。若使用已打开的广告管理页，请在任务结束后刷新该页。"
+    "上户导入支持同一广告组使用多个商品集。默认按原表逐条保留，换集时可只替换组内指定的商品集。",
+    "浏览器仍在运行旧版、扩展目录已经更新时，更新页和侧栏会提示重新加载。请在任务结束后确认，无需重复下载。",
+    "Windows 助手沿用 1.3.0。更新后请刷新已经打开的广告管理页。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "signature": "xCUTuHhbm2YdCgjzSkv6TJEMrRj6NOK0KpTUExXm/AdqlppbpUotf6ZQ5k//ap8WQLe8BX1Ob4XKCfouk5CCEg=="
+  "signature": "DqoQGuifMglU7FLY3rgiilQln0qfqtmkBqJ2v6UBV+1QcMNLkX2KnpbHiVJ3yCZGJpiQGy5rDas5W3uOKh33BQ=="
 }
