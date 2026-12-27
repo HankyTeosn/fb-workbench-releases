@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.13",
+  "version": "3.49.14",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.13",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.13/fb-workbench-v3.49.13.zip",
-  "sha256": "540aea842670657d7203d09520a153072f6d9ff7ce5a7639adce0692fc64b102",
-  "size": 1853899,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.14",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.14/fb-workbench-v3.49.14.zip",
+  "sha256": "0409e90949edba11dbad90ebef8b0943ad3ed80e4079630a7683fd88c3c25ff9",
+  "size": 1858610,
   "notes": [
-    "上户提速。均衡和极速默认可同时准备 4 个系列，保留手动 1–6 的选项。合并重复的视频恢复和状态查询，建组时提前读取封面。完成后显示本轮用时。",
-    "页面重连。天枢会尝试重新连接更新前已打开的广告管理页，无需先刷新。只重试连接探测，不会重新提交广告或预设。",
-    "列同步。页面使用「成效」等系统布局时，可直接从侧栏选择本户已保存的预设，不会切换页面布局。"
+    "上户提速。均衡和极速模式并行准备多语言视频，减少重复查询。系列包含 4 或 5 个广告组且每组仅一条广告时，极速自动模式可同时准备全部广告组。",
+    "多户续建。各账户独立控制并发，修复并行任务只剩一户时可能选错存档的问题。",
+    "防止重复创建。广告提交结果不明时先回查，无法确认就保留断点，不自动重发。账户在任务中变为不可写时，停止本户后续创建。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T00:40:02Z",
-  "signature": "OhgXosHa6ks+esY/jlsM+hBYMnl6Tq5CDIhZhYBxba14tawdW5GPNQvLXUkvwTdu7alCda4BgA79HnkpjyH2Mg=="
+  "published_at": "2026-12-27T11:49:11Z",
+  "signature": "iOeWWnTXFqM7ovMWi/pc1fJ30/evBDDtMhpR4XtmwQ+WY6k1D/Tq1H4w2ZVD7qxG+5bSQLPSatj2q+tfgOtQmQ=="
 }
