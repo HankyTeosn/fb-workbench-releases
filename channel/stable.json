@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.14",
+  "version": "3.49.15",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.14",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.14/fb-workbench-v3.49.14.zip",
-  "sha256": "0409e90949edba11dbad90ebef8b0943ad3ed80e4079630a7683fd88c3c25ff9",
-  "size": 1858610,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.15",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.15/fb-workbench-v3.49.15.zip",
+  "sha256": "cf021123224c799456bd14ff7fb9737581d20d1642a39c8246d2e308b605ce50",
+  "size": 1865788,
   "notes": [
-    "上户提速。均衡和极速模式并行准备多语言视频，减少重复查询。系列包含 4 或 5 个广告组且每组仅一条广告时，极速自动模式可同时准备全部广告组。",
-    "多户续建。各账户独立控制并发，修复并行任务只剩一户时可能选错存档的问题。",
-    "防止重复创建。广告提交结果不明时先回查，无法确认就保留断点，不自动重发。账户在任务中变为不可写时，停止本户后续创建。"
+    "BM 工具箱新增「停止」。像素分配、预检、批量邀请、合作共享、体检和扫描可中途停止。已发出的请求继续收取回执，已完成的操作不会撤销。",
+    "修复批量分配像素时进度提示闪动、窄屏换行和再次分配时按钮跳动的问题。",
+    "跨 BM 共享可核对接收方的待处理像素和数据集。明确显示待接收、仅源端列出和双方清单已核对，避免重复发送。",
+    "修复 BM 体检读取角色和可选字段时的报错。共享请求被拒时显示具体错误码及核对建议。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T11:49:11Z",
-  "signature": "iOeWWnTXFqM7ovMWi/pc1fJ30/evBDDtMhpR4XtmwQ+WY6k1D/Tq1H4w2ZVD7qxG+5bSQLPSatj2q+tfgOtQmQ=="
+  "published_at": "2026-12-27T14:41:07Z",
+  "signature": "cvTdZZp/wdC/+cNTgjysnvBaXPJ8CHK3Izpw5tMba0PJVBHx92cFEZXIFcmUZGV2Siina0oG0hL8q0Ur0mwJ+g=="
 }
