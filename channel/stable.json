@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.12",
+  "version": "3.49.13",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.12",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.12/fb-workbench-v3.49.12.zip",
-  "sha256": "bf04be155985639792de07925a8bbb75fa3c8513e0bd47ce8226adbf194c2a72",
-  "size": 1848755,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.13",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.13/fb-workbench-v3.49.13.zip",
+  "sha256": "540aea842670657d7203d09520a153072f6d9ff7ce5a7639adce0692fc64b102",
+  "size": 1853899,
   "notes": [
-    "列同步新增「导入 JSON 并批量应用」。选一份布局文件，勾选目标账户，确认一次即可。保留文件里的预设名称，不重复添加到模板库。",
-    "恢复 6 户并发预检、3 户并发写入。批量自动跳过同名预设，优先直接通过接口导入。支持的标准列可在接口读不到时用后台广告管理页核对和保存，不需逐户操作。",
-    "写入后核对结果。未确认时暂停，避免重复创建。更新后请刷新广告管理页并重新打开侧栏，批量运行时请保留任务页。"
+    "上户提速。均衡和极速默认可同时准备 4 个系列，保留手动 1–6 的选项。合并重复的视频恢复和状态查询，建组时提前读取封面。完成后显示本轮用时。",
+    "页面重连。天枢会尝试重新连接更新前已打开的广告管理页，无需先刷新。只重试连接探测，不会重新提交广告或预设。",
+    "列同步。页面使用「成效」等系统布局时，可直接从侧栏选择本户已保存的预设，不会切换页面布局。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T00:06:51Z",
-  "signature": "lY0O4OJpD81dotTs7WRdmiJLrxGv1T5vMqOsAwiNaYGwi/b3MmVb8yZ7xMNnGx0PROk94q7S9K0+khgHDYvv8w=="
+  "published_at": "2026-12-27T00:40:02Z",
+  "signature": "OhgXosHa6ks+esY/jlsM+hBYMnl6Tq5CDIhZhYBxba14tawdW5GPNQvLXUkvwTdu7alCda4BgA79HnkpjyH2Mg=="
 }

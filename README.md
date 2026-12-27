@@ -18,9 +18,9 @@
 
 免费功能只需要扩展；激活专业版还需要 Windows 原生授权助手。扩展与授权助手是两个组件，均从 [最新 Release](https://github.com/HankyTeosn/fb-workbench-releases/releases/latest) 的 **Assets** 下载：
 
-| 附件 | 用途 | 当前版本校验（v3.49.12） |
+| 附件 | 用途 | 当前版本校验（v3.49.13） |
 |---|---|---|
-| `fb-workbench-v3.49.12.zip` | 天枢扩展包，后续也从这里更新 | 1,848,755 字节；SHA-256 `bf04be155985639792de07925a8bbb75fa3c8513e0bd47ce8226adbf194c2a72` |
+| `fb-workbench-v3.49.13.zip` | 天枢扩展包，后续也从这里更新 | 1,853,899 字节；SHA-256 `540aea842670657d7203d09520a153072f6d9ff7ce5a7639adce0692fc64b102` |
 | `zenith-auth-host-win64.zip` | Windows 10/11 原生授权助手（v1.3.0）：本机授权恢复及一键更新 | 247,113 字节；SHA-256 `6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015` |
 
 ### 安装原生授权助手
@@ -35,7 +35,7 @@
 
 ### 安装扩展
 
-1. 完整解压 `fb-workbench-v3.49.12.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
+1. 完整解压 `fb-workbench-v3.49.13.zip`；记住解压后直接含 `manifest.json` 的那一层目录。
 2. 在 Chrome 或 Chromium 兼容浏览器打开 `chrome://extensions`，开启「开发者模式」。
 3. 点「加载已解压的扩展程序」，选择含 `manifest.json` 的目录。
 4. 如果中文 Windows 自带解压后的文件中文名显示异常，请用支持 UTF-8 文件名的方式解压；Chrome 不能读带 `_` 开头条目的目录（`_locales` 除外），也不支持直接安装拖入的 zip。
@@ -74,8 +74,8 @@
 `channel/stable.json` 的 `sha256` 与 `size` 对应发布包。Windows PowerShell：
 
 ```powershell
-Get-FileHash .\fb-workbench-v3.49.12.zip -Algorithm SHA256
-(Get-Item .\fb-workbench-v3.49.12.zip).Length
+Get-FileHash .\fb-workbench-v3.49.13.zip -Algorithm SHA256
+(Get-Item .\fb-workbench-v3.49.13.zip).Length
 ```
 
 两个值都要和发布页 / 版本清单一致。不要使用来历不明、版本号更高或校验不符的包。
