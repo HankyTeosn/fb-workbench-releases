@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.15",
+  "version": "3.49.16",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.15",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.15/fb-workbench-v3.49.15.zip",
-  "sha256": "cf021123224c799456bd14ff7fb9737581d20d1642a39c8246d2e308b605ce50",
-  "size": 1865788,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.16",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.16/fb-workbench-v3.49.16.zip",
+  "sha256": "981571371644010f25d3d33b9eff0dfbac4e16826fffe7b93bd806bc0ad17998",
+  "size": 1866041,
   "notes": [
-    "BM 工具箱新增「停止」。像素分配、预检、批量邀请、合作共享、体检和扫描可中途停止。已发出的请求继续收取回执，已完成的操作不会撤销。",
-    "修复批量分配像素时进度提示闪动、窄屏换行和再次分配时按钮跳动的问题。",
-    "跨 BM 共享可核对接收方的待处理像素和数据集。明确显示待接收、仅源端列出和双方清单已核对，避免重复发送。",
-    "修复 BM 体检读取角色和可选字段时的报错。共享请求被拒时显示具体错误码及核对建议。"
+    "上户并行看板在正常排队、等待 Meta 回执时保持蓝色，单独显示等待时间。窄屏下卡片高度更稳定。",
+    "连续 20 秒未收到进度、单步等待满 60 秒或有明确警告时，只用黄色小标签提醒。鼠标悬停可查看完整说明。",
+    "减少多户并行时的重复绘制，保留原有并发数、提交流程和停止操作。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T14:41:07Z",
-  "signature": "cvTdZZp/wdC/+cNTgjysnvBaXPJ8CHK3Izpw5tMba0PJVBHx92cFEZXIFcmUZGV2Siina0oG0hL8q0Ur0mwJ+g=="
+  "published_at": "2026-12-27T14:56:49Z",
+  "signature": "Zt2LDIxhHXamoRKmAYVgc4jvim4JhKgdevD3yKtztFHeEQbrNuDUz7A731eJ+BTfb4uGnseoAYyHTGLji33gxw=="
 }
