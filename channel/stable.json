@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.17",
+  "version": "3.49.18",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.17",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.17/fb-workbench-v3.49.17.zip",
-  "sha256": "665e49fc75267ec248aeef5086def036ff564ef07ef4e09afa9f54cc0e958a23",
-  "size": 1871527,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.18",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.18/fb-workbench-v3.49.18.zip",
+  "sha256": "7a82cdb1ca80f163cd6c52c30ea30d8c270a743f85502005bf5e765e0338d919",
+  "size": 1874198,
   "notes": [
-    "上户均衡和极速模式提前读取视频封面。同一账户、同一任务内，内容相同的封面可共用已确认的上传结果。",
-    "根据响应时间和可用配额调整节奏。限流时自动降速，连续成功后逐步恢复，保留原有并发上限、停止和防重复创建保护。",
-    "多户进度卡分别显示本户和整批速度、本批新增及预计剩余时间。续建时，已有广告不计入新增速度。",
-    "区分本地排队、素材上传、等待 Meta 回执和等待配额恢复，修复多户总进度与并发耗时统计。"
+    "批量修改竞价时，每包最多 20 个广告组。延长每包的等待时间，并预留时间核对结果。",
+    "未收到明确回执时，天枢会按广告组 ID 只读查询，核对竞价策略和目标值。",
+    "操作回执单独列出「未发送」和「未确认」。未确认项不会自动重发，避免重复修改。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T15:51:40Z",
-  "signature": "5+qsWI/bIc6YIyWfb/BHI6pJM2U8AfkURhX+FG/zojkMvgVQAHwwwvgyjdIuT1UGlt+Rvb00+slN9xZWiKzjOg=="
+  "published_at": "2026-12-27T16:37:05Z",
+  "signature": "7TjRWNGSxs0ExDA51dq0QgfWA6s3rO50UUQ84aWavuyVFQSu31/hAZXwyKqk/gqT5DZN4RdY/kxqFcrmXI2kcQ=="
 }
