@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.16",
+  "version": "3.49.17",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.16",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.16/fb-workbench-v3.49.16.zip",
-  "sha256": "981571371644010f25d3d33b9eff0dfbac4e16826fffe7b93bd806bc0ad17998",
-  "size": 1866041,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.17",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.17/fb-workbench-v3.49.17.zip",
+  "sha256": "665e49fc75267ec248aeef5086def036ff564ef07ef4e09afa9f54cc0e958a23",
+  "size": 1871527,
   "notes": [
-    "上户并行看板在正常排队、等待 Meta 回执时保持蓝色，单独显示等待时间。窄屏下卡片高度更稳定。",
-    "连续 20 秒未收到进度、单步等待满 60 秒或有明确警告时，只用黄色小标签提醒。鼠标悬停可查看完整说明。",
-    "减少多户并行时的重复绘制，保留原有并发数、提交流程和停止操作。"
+    "上户均衡和极速模式提前读取视频封面。同一账户、同一任务内，内容相同的封面可共用已确认的上传结果。",
+    "根据响应时间和可用配额调整节奏。限流时自动降速，连续成功后逐步恢复，保留原有并发上限、停止和防重复创建保护。",
+    "多户进度卡分别显示本户和整批速度、本批新增及预计剩余时间。续建时，已有广告不计入新增速度。",
+    "区分本地排队、素材上传、等待 Meta 回执和等待配额恢复，修复多户总进度与并发耗时统计。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T14:56:49Z",
-  "signature": "Zt2LDIxhHXamoRKmAYVgc4jvim4JhKgdevD3yKtztFHeEQbrNuDUz7A731eJ+BTfb4uGnseoAYyHTGLji33gxw=="
+  "published_at": "2026-12-27T15:51:40Z",
+  "signature": "5+qsWI/bIc6YIyWfb/BHI6pJM2U8AfkURhX+FG/zojkMvgVQAHwwwvgyjdIuT1UGlt+Rvb00+slN9xZWiKzjOg=="
 }
