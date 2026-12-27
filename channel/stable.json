@@ -1,18 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.18",
+  "version": "3.49.19",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.18",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.18/fb-workbench-v3.49.18.zip",
-  "sha256": "7a82cdb1ca80f163cd6c52c30ea30d8c270a743f85502005bf5e765e0338d919",
-  "size": 1874198,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.19",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.19/fb-workbench-v3.49.19.zip",
+  "sha256": "c303f90a9bec6ee404da2fc9bbdb2e8b23be0ff33bb4ce8c4f1143800903d68b",
+  "size": 1890215,
   "notes": [
-    "批量修改竞价时，每包最多 20 个广告组。延长每包的等待时间，并预留时间核对结果。",
-    "未收到明确回执时，天枢会按广告组 ID 只读查询，核对竞价策略和目标值。",
-    "操作回执单独列出「未发送」和「未确认」。未确认项不会自动重发，避免重复修改。"
+    "素材分析会补查所选语言的上传文件名，也会复用广告详情中已确认的名称。同类同名且时长、哈希不冲突的素材可以合并，支持按文件名和素材 ID 搜索。",
+    "修复总控台拖列后右侧留白、窄列预算截断和小计遮挡。展开设置、切换层级和缩放窗口时保留自定义列宽。",
+    "多户上户最多 4 路，单户回执不明时单独保留进度，其他空闲路继续接下一户。分户回执支持筛选、复制和核对后续建，未确认项不会自动重发。",
+    "批量改竞价时，同一账户按顺序处理，不同账户最多 3 路并行。限流或结果不明时暂停派发，保留在途回执。",
+    "分像素的长回执跟随整页滚动，可快速返回分配区。搜索后「全选当前」只影响显示的结果，保留其他勾选。",
+    "导出器启动时就能选文件，准备好后读取最后一次选择。加快大表选行、账户筛选和总控台报表显示。列同步和下载中心减少重复刷新，查看进度时保留滚动位置。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T16:37:05Z",
-  "signature": "7TjRWNGSxs0ExDA51dq0QgfWA6s3rO50UUQ84aWavuyVFQSu31/hAZXwyKqk/gqT5DZN4RdY/kxqFcrmXI2kcQ=="
+  "published_at": "2026-12-27T19:44:19Z",
+  "signature": "PeIXVvjo8eWv7alx8oxzp/SuizqmXXq4dNBxugbhuPLuoXTQoGr0OuCvp8hjiiuq20EUOm20eRuCc2/HTxbPSQ=="
 }
