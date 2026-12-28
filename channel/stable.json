@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.23",
+  "version": "3.49.24",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.23",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.23/fb-workbench-v3.49.23.zip",
-  "sha256": "570b0eeda6fca1fa3f01e56b0d0cea168ef5c65e26552ba45a7ee55cd561c836",
-  "size": 1921824,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.24",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.24/fb-workbench-v3.49.24.zip",
+  "sha256": "dab829c6d406271f5989b9ec866c2411fb1deab5ad6a00866f052aab85dc6fdf",
+  "size": 1923460,
   "notes": [
-    "目录广告导入新增「自动裁剪视频」和「以精品栏形式显示」两个独立选项。原表已写明的开关逐条保留。",
-    "表格缺项时，天枢会按原广告编号尝试读取有权查看的创意设置。仍有缺项时只需为每项选择一次，选择仅应用到本批缺失的行。",
-    "续建和写入超时后会核对商品集及展示设置，避免误用同名创意。",
+    "修复部分账户在列同步批量导入时，预检通过却在保存前读不到设置的问题。",
+    "接口批量默认勾选「优先创建」。查到同名预设会跳过，查重不完整时也会尝试创建，可能出现重复。需要严格查重时可取消勾选。",
+    "优先创建时，单户回执不明会标记为待核对，不自动重发，其他账户继续处理。平台限流或登录失效时仍会暂停。",
     "现有 Windows 助手可直接一键更新。更新前请等待正在执行的任务结束。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-28T11:41:49Z",
-  "signature": "kP+8pv5jZ/kD7yPPasA7KSQxYmSjBrH4FimVCHQr0tbzviPXGL/vJ4wZx3wXWdW3UqRXYFNxC7SpayLFNT0PFw=="
+  "published_at": "2026-12-28T16:39:17Z",
+  "signature": "OI1q9qStS2Lo+cCMgF2uiCasP2u5Yvqxkw4MF88QuEpWjAdf+uTtRqUytOc8WXMMSKKzkExhiGE93RMuTVE6zA=="
 }
