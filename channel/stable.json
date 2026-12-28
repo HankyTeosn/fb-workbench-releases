@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.21",
+  "version": "3.49.22",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.21",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.21/fb-workbench-v3.49.21.zip",
-  "sha256": "a592944a7fda4f1e8f6f75f52549788c7c6c8ea3cc21c9ba150065e4467938ea",
-  "size": 1914753,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.22",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.22/fb-workbench-v3.49.22.zip",
+  "sha256": "271bdf4ece5112f899deb834631b57bf1e1269141ecc850ec85ec7fba6bb2a38",
+  "size": 1916113,
   "notes": [
-    "导入上户时，同一账户的相同计划自动续建，已有完成记录的默认跳过。同名表改了计划会另建一套，原进度保留。勾选「从头重建」仍会重新创建整套广告。",
-    "提交广告或广告组遇到 HTTP 500 时，天枢会自动核对。能唯一确认的沿用原结果，查不清的保留进度、不重复提交，其他账户可继续并行。",
-    "缩短单户重建的确认前等待，保留提交前的账户、计划和权限检查。",
-    "修复总控台调整窗口大小和切换下拉选项时可能出现的浏览器警告。现有 Windows 助手可直接一键更新。"
+    "修复列同步中部分自选列和自定义指标模板批量应用时卡在「核实账户设置」的问题。仍可直接点击「保存模板」，再从本机模板中选择「批量应用」。",
+    "选户时显示模板来源账户，方便区分同名模板。目标户已有同名预设会跳过，权限不足或列表不全时不会新建预设。",
+    "补查账户设置后保存的预设会回读核对。结果不明时显示「待核对」，请先在目标账户的「列」菜单确认，避免重复创建。",
+    "现有 Windows 助手可直接一键更新。更新前请等待正在执行的任务结束。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-28T08:17:03Z",
-  "signature": "CPVo8gOvO0cjn5YIs7cZERk0kjciVA///qMQdJZGJlY7XlQY4cbvMN8xSitIVxQn/dxwECpiNeopjcUBj4EW6w=="
+  "published_at": "2026-12-28T09:36:46Z",
+  "signature": "021Ale9VyUaxCn5bWB8OiCiNfPrgP8kTo1g+VNtnaptJABz0EM0gvPxVCMn+5TyajkhBsd+NjT19rQZvddoVXQ=="
 }
