@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.20",
+  "version": "3.49.21",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.20",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.20/fb-workbench-v3.49.20.zip",
-  "sha256": "30b66611ebc5b7732d2104cf9dbf48fcbf2ffc63358d460c61da958fd58c4cdf",
-  "size": 1904736,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.21",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.21/fb-workbench-v3.49.21.zip",
+  "sha256": "a592944a7fda4f1e8f6f75f52549788c7c6c8ea3cc21c9ba150065e4467938ea",
+  "size": 1914753,
   "notes": [
-    "总控台扫描广告系列后，会自动加载广告组和广告。切换层级可直接查看已读数据，停止同步后保留进度，点「补齐缺项」只读取缺少的内容。",
-    "广告组和广告从 6 路并行开始，响应稳定时逐步升至 8 路。优先加载勾选的系列和正在查看的账户，遇到限流暂停派发，再从 3 路恢复。",
-    "修复快速切换广告、账户或日期时旧结果覆盖当前内容的问题。减少重复诊断和后台刷新，优化长列表滚动和键盘操作。",
-    "改进一键更新的进度和重试提示，避免连续点击重复提交更新请求。"
+    "导入上户时，同一账户的相同计划自动续建，已有完成记录的默认跳过。同名表改了计划会另建一套，原进度保留。勾选「从头重建」仍会重新创建整套广告。",
+    "提交广告或广告组遇到 HTTP 500 时，天枢会自动核对。能唯一确认的沿用原结果，查不清的保留进度、不重复提交，其他账户可继续并行。",
+    "缩短单户重建的确认前等待，保留提交前的账户、计划和权限检查。",
+    "修复总控台调整窗口大小和切换下拉选项时可能出现的浏览器警告。现有 Windows 助手可直接一键更新。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-27T23:13:43Z",
-  "signature": "icpcH09UL9OSSH+N3maPNGLj4WTrq3sVwe96wMfmOQ7xxHoKKYOLborZuPq805dFb1kZCnji3K17eXFqFFZ51A=="
+  "published_at": "2026-12-28T08:17:03Z",
+  "signature": "CPVo8gOvO0cjn5YIs7cZERk0kjciVA///qMQdJZGJlY7XlQY4cbvMN8xSitIVxQn/dxwECpiNeopjcUBj4EW6w=="
 }
