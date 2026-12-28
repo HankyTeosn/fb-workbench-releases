@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.22",
+  "version": "3.49.23",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.22",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.22/fb-workbench-v3.49.22.zip",
-  "sha256": "271bdf4ece5112f899deb834631b57bf1e1269141ecc850ec85ec7fba6bb2a38",
-  "size": 1916113,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.23",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.23/fb-workbench-v3.49.23.zip",
+  "sha256": "570b0eeda6fca1fa3f01e56b0d0cea168ef5c65e26552ba45a7ee55cd561c836",
+  "size": 1921824,
   "notes": [
-    "修复列同步中部分自选列和自定义指标模板批量应用时卡在「核实账户设置」的问题。仍可直接点击「保存模板」，再从本机模板中选择「批量应用」。",
-    "选户时显示模板来源账户，方便区分同名模板。目标户已有同名预设会跳过，权限不足或列表不全时不会新建预设。",
-    "补查账户设置后保存的预设会回读核对。结果不明时显示「待核对」，请先在目标账户的「列」菜单确认，避免重复创建。",
+    "目录广告导入新增「自动裁剪视频」和「以精品栏形式显示」两个独立选项。原表已写明的开关逐条保留。",
+    "表格缺项时，天枢会按原广告编号尝试读取有权查看的创意设置。仍有缺项时只需为每项选择一次，选择仅应用到本批缺失的行。",
+    "续建和写入超时后会核对商品集及展示设置，避免误用同名创意。",
     "现有 Windows 助手可直接一键更新。更新前请等待正在执行的任务结束。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-28T09:36:46Z",
-  "signature": "021Ale9VyUaxCn5bWB8OiCiNfPrgP8kTo1g+VNtnaptJABz0EM0gvPxVCMn+5TyajkhBsd+NjT19rQZvddoVXQ=="
+  "published_at": "2026-12-28T11:41:49Z",
+  "signature": "kP+8pv5jZ/kD7yPPasA7KSQxYmSjBrH4FimVCHQr0tbzviPXGL/vJ4wZx3wXWdW3UqRXYFNxC7SpayLFNT0PFw=="
 }
