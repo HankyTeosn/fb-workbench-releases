@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.25",
+  "version": "3.49.26",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.25",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.25/fb-workbench-v3.49.25.zip",
-  "sha256": "47f903fe82d8cc365664ddfa0a6712907f61aa0b6352199a6ae8376e7a2f30b8",
-  "size": 1923976,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.26",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.26/fb-workbench-v3.49.26.zip",
+  "sha256": "575a38e29a2a594e1907559d57fb166255e0b47f22c604726782ae418fdea978",
+  "size": 1925390,
   "notes": [
-    "「保存模板」后的批量应用和「导入 JSON 并批量应用」都默认使用原版批量创建流程。预检读到的账户设置编号可直接复用，缺少设置时会尝试初始化。",
-    "取消页面同步一次最多选择 100 个账户的限制。账户列表可继续读取第 10 页以后的账户。",
-    "查到同名预设会跳过。列表不完整时也会尝试创建，可能出现同名预设。如需严格查重，请取消勾选「原版批量创建」。",
-    "单户写入回执不明时不会自动重发。现有 Windows 助手可一键更新，请等正在执行的任务结束后再更新。"
+    "总控台素材分析翻页更快。修复切换币种或刷新素材后，明细和合计仍显示旧数据的问题。",
+    "中文输入选字后再搜索。调整筛选或排序后继续翻页时，之前的搜索不会再把列表拉回首页。",
+    "用键盘翻页或继续展开广告明细时，焦点会跟到可用按钮或明细标题。长列表滚动更流畅，窄屏也能看清无匹配结果的提示。",
+    "现有 Windows 助手可一键更新。请等正在执行的任务结束后再更新。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-28T17:31:08Z",
-  "signature": "CZXEzsyD7FCLRDC/ym5tbbXSKdgqAu4ORaGjNIu1SK+pFadJzsdh4et9DTTfONTWFHitmZ9LvnLmaQgorTHMXw=="
+  "published_at": "2026-12-28T21:59:18Z",
+  "signature": "av2OrLqAxbuVoHUcyZXuFibDXVZfpfm8h4QyCNTNjGFX1Gdgb0/cKzoI4WSi3KSCuDe8G0o/cP/frPzeOQQTuA=="
 }
