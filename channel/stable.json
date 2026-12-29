@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.29",
+  "version": "3.49.30",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.29",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.29/fb-workbench-v3.49.29.zip",
-  "sha256": "4df9ea92c62b755ed17685ab96ef018c174808ea1aa2416f8214876a3b6784d3",
-  "size": 2032925,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.30",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.30/fb-workbench-v3.49.30.zip",
+  "sha256": "67127d8920f558963488c44d6fc14628f7f0aee591d7826569f1e4a929def78c",
+  "size": 2043745,
   "notes": [
-    "修复批量绑卡回执把已提交、仍待本人验证的卡列为剩余卡的问题。已用、暂留、剩余分开统计。",
-    "回执按账户核对付款方式。账单已显示目标尾号时，仍需本人验证的账户会明确标注。提交前遇到账户验证也会单独说明。",
-    "同一张卡对应多个账户时，中途停止会保留未执行账户的原配对。展开明细可查看卡序号、尾号和待核对原因。",
-    "请等正在执行的任务结束后再更新。旧版结果不明的记录，请先到账单页核实，避免重复提交。"
+    "BM 资产共享支持一次选择多个接收方，自动去重。发送前逐家核对资产和权限，素材库默认仅查看，可单独确认授予管理内容权限。",
+    "共享回执按接收方和资产分别展示，区分待接收、权限不足、未发送和未确认。支持只读复核和定向重试，已有共享关系不会自动提升权限。",
+    "普通页面文字提示移到授权状态中，不再暂停任务。只有验卡查询受限时，仍可读取待付账户和 BM 资产清单。真实验证和平台限制仍会提示。",
+    "改进等待原因和可重试时间的显示，去掉重复限频时额外增加的十分钟等待。请在当前任务结束并保存临时输入后更新。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T16:40:47Z",
-  "signature": "80Oa1PBQa8st9y+YOGa5WRZ4v/Ecs3REolS1j8SI+NNfAzIBH4NzjsZtawb7V5zbfawcoOWplwP/5EOMZQa9qA=="
+  "published_at": "2026-12-29T17:40:17Z",
+  "signature": "EvdN23GWoPhiLxNgPwJ9Lxrvs70qmEMkx9JtzzcODCoiPrYBaOcY3QlUWxGJFNIANO2HEX1DnEeWv/HWR2n9jg=="
 }
