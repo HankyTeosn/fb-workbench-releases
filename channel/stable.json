@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.32",
+  "version": "3.49.33",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.32",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.32/fb-workbench-v3.49.32.zip",
-  "sha256": "00d646205bd02b0957ed79511659a84bf61c0c6d3a385bb59ed5596fd8c75593",
-  "size": 2058851,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.33",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.33/fb-workbench-v3.49.33.zip",
+  "sha256": "56c3059751b31c5a092809c65b9a8a30fa2cd6b29f0f39d87c486483a8160b38",
+  "size": 2064517,
   "notes": [
-    "资产页新增「排除未验卡户」，勾选后只显示主卡已确认可用的账户。无卡、需验证、已过期或状态不明的账户不参与复制和导出，取消勾选可查看原名单。",
-    "验卡、待付账户和资产扫描按平台回执安排等待。单个账户受限时，其他正常账户继续查询。",
-    "保持面板打开，等待到期后会自动补查。可随时取消。平台要求人工查验时，请先在原页面处理。",
-    "合并重复的名单请求，修复深度刷新受限后旧结果可能被当成最新结果的问题。更新前请先结束任务并保存临时输入。"
+    "资产页勾选「排除未验卡户」后，核实一户就显示一户。单户等待时，其他账户继续核对。",
+    "验卡、待付和资产扫描共享同一用户的有效结果，合并重复请求。切换用户后重新核对。",
+    "同一张主卡的验证信息可以互相补充。需验证、已过期或仅有尾号的卡不会当成可用卡。",
+    "分开显示平台限流、本机等待和待核实状态。补查期间请保持面板打开。更新前请先保存临时输入并结束正在运行的任务。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T20:55:45Z",
-  "signature": "dcZtzVBv7y1M7GkgL7l1jG5z/diS4rrIZGPVGv3quikTmwT3AdPmm3LMYVrlv+rsfkeSyDlobNn/0YUno/panw=="
+  "published_at": "2026-12-29T21:53:00Z",
+  "signature": "hbR0XbhfgmOk0lQCatmwp2s7PohxgPJBCZh8PznwCI8q+1h8qKiB2OaKe/Dg1Yf4e55JSDIGVBNPbUxb6twlwg=="
 }
