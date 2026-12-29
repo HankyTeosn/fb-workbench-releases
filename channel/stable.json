@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.28",
+  "version": "3.49.29",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.28",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.28/fb-workbench-v3.49.28.zip",
-  "sha256": "94335c9dcfb08495cdb1f5a3b75c473b1600db5cb47b82bc036c7f7b386782bc",
-  "size": 2030670,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.29",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.29/fb-workbench-v3.49.29.zip",
+  "sha256": "4df9ea92c62b755ed17685ab96ef018c174808ea1aa2416f8214876a3b6784d3",
+  "size": 2032925,
   "notes": [
-    "上户进度与回执分开显示已确认、待核对和未执行的项目。续建前会核对原计划与存档，结果不明的操作不会自动重发。",
-    "总控台按账户和层级核对预算、竞价，减少重复读取。资料不完整时保留待核对记录。",
-    "导出器优化大表去重、语言和预设切换。加载期间也能打开高级设置，修复首次点击没有响应的问题。",
-    "改善窄屏工作台、长进度提示和列表滚动体验。请等正在执行的任务结束后再更新。"
+    "修复批量绑卡回执把已提交、仍待本人验证的卡列为剩余卡的问题。已用、暂留、剩余分开统计。",
+    "回执按账户核对付款方式。账单已显示目标尾号时，仍需本人验证的账户会明确标注。提交前遇到账户验证也会单独说明。",
+    "同一张卡对应多个账户时，中途停止会保留未执行账户的原配对。展开明细可查看卡序号、尾号和待核对原因。",
+    "请等正在执行的任务结束后再更新。旧版结果不明的记录，请先到账单页核实，避免重复提交。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T13:10:40Z",
-  "signature": "MO3P7fabXN/F9PHAcP+R41s7xWq/k3czBtQ9/4ZOfSDGu4nIsSEqIpF75+MOMG0aOSKXJPhJWxrdfe5pqxTv+Q=="
+  "published_at": "2026-12-29T16:40:47Z",
+  "signature": "80Oa1PBQa8st9y+YOGa5WRZ4v/Ecs3REolS1j8SI+NNfAzIBH4NzjsZtawb7V5zbfawcoOWplwP/5EOMZQa9qA=="
 }
