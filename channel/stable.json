@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.27",
+  "version": "3.49.28",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.27",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.27/fb-workbench-v3.49.27.zip",
-  "sha256": "1b245435bd17f5c2e76b260fe7426b312f2b42e556c32be3ec685f30441576b2",
-  "size": 1927757,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.28",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.28/fb-workbench-v3.49.28.zip",
+  "sha256": "94335c9dcfb08495cdb1f5a3b75c473b1600db5cb47b82bc036c7f7b386782bc",
+  "size": 2030670,
   "notes": [
-    "打开天枢、切换功能或回到窗口时，较早的授权结果不再覆盖新状态。暂时无法核验时可在原页面重新核验。",
-    "安全暂停提示显示预计复核时间。读取失败时会再核对本地状态，也可手动核对，不会重新提交任务。",
-    "总控台连续应用相同日期时复用正在进行的同一次读取。切换账户、重新连接或停止后，不再显示上一次请求返回的结果。",
-    "现有 Windows 助手可一键更新。请等正在执行的任务结束后再更新。"
+    "上户进度与回执分开显示已确认、待核对和未执行的项目。续建前会核对原计划与存档，结果不明的操作不会自动重发。",
+    "总控台按账户和层级核对预算、竞价，减少重复读取。资料不完整时保留待核对记录。",
+    "导出器优化大表去重、语言和预设切换。加载期间也能打开高级设置，修复首次点击没有响应的问题。",
+    "改善窄屏工作台、长进度提示和列表滚动体验。请等正在执行的任务结束后再更新。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T00:37:51Z",
-  "signature": "O99EfpZgUwRVVa4WMgZaDgk85sJvbGxpv6rxDdhrmvCKiVAzH39o8Ich50EhCBDPet1ZMOSI9UYpOHmffilwAw=="
+  "published_at": "2026-12-29T13:10:40Z",
+  "signature": "MO3P7fabXN/F9PHAcP+R41s7xWq/k3czBtQ9/4ZOfSDGu4nIsSEqIpF75+MOMG0aOSKXJPhJWxrdfe5pqxTv+Q=="
 }
