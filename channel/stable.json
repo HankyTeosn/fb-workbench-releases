@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.31",
+  "version": "3.49.32",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.31",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.31/fb-workbench-v3.49.31.zip",
-  "sha256": "9a0f4e3688c1943096baeb7ea62b378d30dc50e708527ab62feca9c4bb553176",
-  "size": 2043873,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.32",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.32/fb-workbench-v3.49.32.zip",
+  "sha256": "00d646205bd02b0957ed79511659a84bf61c0c6d3a385bb59ed5596fd8c75593",
+  "size": 2058851,
   "notes": [
-    "单户和批量上户时，未读到付款信息或看到普通支付提示，仍会继续创建。账户停用等限制仍会正常提示。",
-    "Meta 明确返回付款方式不可用（#1359188）时，仅暂停该账户并保留已建进度。其他账户继续并行，空位自动补入下一户。",
-    "支付回执会提示核对付款方式和验证状态。写入结果不明的广告仍先核对，不自动重发。请在任务结束并保存临时输入后更新。"
+    "资产页新增「排除未验卡户」，勾选后只显示主卡已确认可用的账户。无卡、需验证、已过期或状态不明的账户不参与复制和导出，取消勾选可查看原名单。",
+    "验卡、待付账户和资产扫描按平台回执安排等待。单个账户受限时，其他正常账户继续查询。",
+    "保持面板打开，等待到期后会自动补查。可随时取消。平台要求人工查验时，请先在原页面处理。",
+    "合并重复的名单请求，修复深度刷新受限后旧结果可能被当成最新结果的问题。更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T18:09:41Z",
-  "signature": "eu62X3AEeAlQlV+NjTmItX/h8BiUuA/eE8he2ehlQKDFFfebUCFhiWyvQiyRdVFQwyOQwlejQ0wcsN6AaP9A1g=="
+  "published_at": "2026-12-29T20:55:45Z",
+  "signature": "dcZtzVBv7y1M7GkgL7l1jG5z/diS4rrIZGPVGv3quikTmwT3AdPmm3LMYVrlv+rsfkeSyDlobNn/0YUno/panw=="
 }
