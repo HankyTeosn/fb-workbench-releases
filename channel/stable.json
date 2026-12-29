@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.26",
+  "version": "3.49.27",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.26",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.26/fb-workbench-v3.49.26.zip",
-  "sha256": "575a38e29a2a594e1907559d57fb166255e0b47f22c604726782ae418fdea978",
-  "size": 1925390,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.27",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.27/fb-workbench-v3.49.27.zip",
+  "sha256": "1b245435bd17f5c2e76b260fe7426b312f2b42e556c32be3ec685f30441576b2",
+  "size": 1927757,
   "notes": [
-    "总控台素材分析翻页更快。修复切换币种或刷新素材后，明细和合计仍显示旧数据的问题。",
-    "中文输入选字后再搜索。调整筛选或排序后继续翻页时，之前的搜索不会再把列表拉回首页。",
-    "用键盘翻页或继续展开广告明细时，焦点会跟到可用按钮或明细标题。长列表滚动更流畅，窄屏也能看清无匹配结果的提示。",
+    "打开天枢、切换功能或回到窗口时，较早的授权结果不再覆盖新状态。暂时无法核验时可在原页面重新核验。",
+    "安全暂停提示显示预计复核时间。读取失败时会再核对本地状态，也可手动核对，不会重新提交任务。",
+    "总控台连续应用相同日期时复用正在进行的同一次读取。切换账户、重新连接或停止后，不再显示上一次请求返回的结果。",
     "现有 Windows 助手可一键更新。请等正在执行的任务结束后再更新。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-28T21:59:18Z",
-  "signature": "av2OrLqAxbuVoHUcyZXuFibDXVZfpfm8h4QyCNTNjGFX1Gdgb0/cKzoI4WSi3KSCuDe8G0o/cP/frPzeOQQTuA=="
+  "published_at": "2026-12-29T00:37:51Z",
+  "signature": "O99EfpZgUwRVVa4WMgZaDgk85sJvbGxpv6rxDdhrmvCKiVAzH39o8Ich50EhCBDPet1ZMOSI9UYpOHmffilwAw=="
 }
