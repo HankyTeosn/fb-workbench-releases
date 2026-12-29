@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.30",
+  "version": "3.49.31",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.30",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.30/fb-workbench-v3.49.30.zip",
-  "sha256": "67127d8920f558963488c44d6fc14628f7f0aee591d7826569f1e4a929def78c",
-  "size": 2043745,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.31",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.31/fb-workbench-v3.49.31.zip",
+  "sha256": "9a0f4e3688c1943096baeb7ea62b378d30dc50e708527ab62feca9c4bb553176",
+  "size": 2043873,
   "notes": [
-    "BM 资产共享支持一次选择多个接收方，自动去重。发送前逐家核对资产和权限，素材库默认仅查看，可单独确认授予管理内容权限。",
-    "共享回执按接收方和资产分别展示，区分待接收、权限不足、未发送和未确认。支持只读复核和定向重试，已有共享关系不会自动提升权限。",
-    "普通页面文字提示移到授权状态中，不再暂停任务。只有验卡查询受限时，仍可读取待付账户和 BM 资产清单。真实验证和平台限制仍会提示。",
-    "改进等待原因和可重试时间的显示，去掉重复限频时额外增加的十分钟等待。请在当前任务结束并保存临时输入后更新。"
+    "单户和批量上户时，未读到付款信息或看到普通支付提示，仍会继续创建。账户停用等限制仍会正常提示。",
+    "Meta 明确返回付款方式不可用（#1359188）时，仅暂停该账户并保留已建进度。其他账户继续并行，空位自动补入下一户。",
+    "支付回执会提示核对付款方式和验证状态。写入结果不明的广告仍先核对，不自动重发。请在任务结束并保存临时输入后更新。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T17:40:17Z",
-  "signature": "EvdN23GWoPhiLxNgPwJ9Lxrvs70qmEMkx9JtzzcODCoiPrYBaOcY3QlUWxGJFNIANO2HEX1DnEeWv/HWR2n9jg=="
+  "published_at": "2026-12-29T18:09:41Z",
+  "signature": "eu62X3AEeAlQlV+NjTmItX/h8BiUuA/eE8he2ehlQKDFFfebUCFhiWyvQiyRdVFQwyOQwlejQ0wcsN6AaP9A1g=="
 }
