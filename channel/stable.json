@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.33",
+  "version": "3.49.34",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.33",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.33/fb-workbench-v3.49.33.zip",
-  "sha256": "56c3059751b31c5a092809c65b9a8a30fa2cd6b29f0f39d87c486483a8160b38",
-  "size": 2064517,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.34",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.34/fb-workbench-v3.49.34.zip",
+  "sha256": "c0b210d014e6821d543ffce823f864260133765c8d7f5972844751d7b742b06e",
+  "size": 2084416,
   "notes": [
-    "资产页勾选「排除未验卡户」后，核实一户就显示一户。单户等待时，其他账户继续核对。",
-    "验卡、待付和资产扫描共享同一用户的有效结果，合并重复请求。切换用户后重新核对。",
-    "同一张主卡的验证信息可以互相补充。需验证、已过期或仅有尾号的卡不会当成可用卡。",
-    "分开显示平台限流、本机等待和待核实状态。补查期间请保持面板打开。更新前请先保存临时输入并结束正在运行的任务。"
+    "资产页改为点击「开始扫描」后读取。资产和 BM 验卡结果按原核实时间复用 3 小时。查看新增、解封账户或最新状态，请点「深度刷新」。",
+    "「排除未验卡户」只排除 BM 验卡明确标记需验证的账户。无卡、过期和待核实的账户保留并标注，可另勾「仅已绑卡」。",
+    "多个入口合并重复查询。单户受限时其他正常户继续，名单和账单分别等待，深度刷新中断后只补查未完成部分。",
+    "总控台减少后台预加载，查询遇限时保留已读结果。日期数据未读全时保留原表并提示。",
+    "上户支持含超长多语言正文的大表。完整保留正文，按原行和语言位核对，减少手动拆表。",
+    "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-29T21:53:00Z",
-  "signature": "hbR0XbhfgmOk0lQCatmwp2s7PohxgPJBCZh8PznwCI8q+1h8qKiB2OaKe/Dg1Yf4e55JSDIGVBNPbUxb6twlwg=="
+  "published_at": "2026-12-30T00:41:21Z",
+  "signature": "7SDIWJqDw6h1Lj8+Tm2O6fSi+fq4GB7ZF31WLgaUrj7uvYQ02czu2Q0jP0BjQIiHCPms3ZkvP3u0BYuBn2h7yA=="
 }
