@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.37",
+  "version": "3.49.38",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.37",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.37/fb-workbench-v3.49.37.zip",
-  "sha256": "fff53f47e825b46938395c4903f4fb0d8aaef60eadc235421bdf7b69f0bf36d5",
-  "size": 2103652,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.38",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.38/fb-workbench-v3.49.38.zip",
+  "sha256": "dfecddea0d5a91817607934903b0840bd1ea61300727580a1ceb2a24721b41d3",
+  "size": 2156539,
   "notes": [
-    "资产大名单分块保存，普通扫描优先补查缺失结果。资产与 BM 验卡合并重复查询，按户复用 3 小时内的有效结果。",
-    "BM 验卡和待付改为手动启动。打开页面、切换 BM 或刷新工具箱时不会自动扫描。",
-    "待付查询单独复用 60 秒内的完整名单。付款后请点「刷新余额」重新查询。",
-    "首次请点「扫描所有绑卡账户」。勾选「只看需验证」后，深度刷新只查当前筛选出的需验证账户，保留其他账户的结果和核实时间。",
-    "没有匹配的需验证账户时，深度刷新不会发起查询。",
-    "部分账户受限时，重开面板仍能看到同一登录、同一 BM 下 3 小时内已核实的结果。未读取的账户仍待核实。",
+    "资产和 BM 按需补查账单，复用同一登录身份下的有效结果，重开面板或浏览器后减少重复查询。",
+    "资产页增加「仅已验卡」筛选，保留宽松筛选。查询进度可查看请求明细、缓存复用和待核实账户。",
+    "精简各模块的布局和常用操作，侧边栏入口回到顶栏。",
+    "上户按组预检素材。极速模式根据首条广告的实际耗时调整后续准备进度。",
+    "上户遇到 HTTP 500 后自动回查，查空仍保留待核对。核实缺失后，可在单户原表中选择符合条件的广告，在原组补建。",
+    "进度卡分别显示已建系列、建完系列、已建广告组和确认广告。创建成功不代表审核通过。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-30T12:27:29Z",
-  "signature": "18BNwoGZuJGDT5dILyDoMVUMx1Otv5tV+ko+tN/HZhwqSWv/sbUf0mvCWHlTxLz+LT5o/AdwqQBfomDMBdf7FQ=="
+  "published_at": "2026-12-30T19:14:38Z",
+  "signature": "uUL4zjocvEDG0uwp8MQ4qVU5SCbcHeYdbZDXO2EkvEwlcL8y8u+Z0+UUVOBhSqXsTue4vWwDEKgEYwGZ1XmcUg=="
 }
