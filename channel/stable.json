@@ -1,19 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.36",
+  "version": "3.49.37",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.36",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.36/fb-workbench-v3.49.36.zip",
-  "sha256": "2b8c3654e18e50ed092f2142958e4ba4c99e39e4e3f78ef2450edf20e2532ba1",
-  "size": 2095586,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.37",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.37/fb-workbench-v3.49.37.zip",
+  "sha256": "fff53f47e825b46938395c4903f4fb0d8aaef60eadc235421bdf7b69f0bf36d5",
+  "size": 2103652,
   "notes": [
-    "批量绑卡按原配对顺序逐户显示结果，区分待验证、待核实、未提交和未执行。",
-    "账单页已显示目标卡尾号但仍需验证时，单独标注验证状态。列表未加载完整或保存结果不明时，保留待核实，避免误报或重复提交。",
-    "改进切换名单、清空输入和停止时的处理，避免旧结果覆盖当前内容。",
+    "资产大名单分块保存，普通扫描优先补查缺失结果。资产与 BM 验卡合并重复查询，按户复用 3 小时内的有效结果。",
+    "BM 验卡和待付改为手动启动。打开页面、切换 BM 或刷新工具箱时不会自动扫描。",
+    "待付查询单独复用 60 秒内的完整名单。付款后请点「刷新余额」重新查询。",
+    "首次请点「扫描所有绑卡账户」。勾选「只看需验证」后，深度刷新只查当前筛选出的需验证账户，保留其他账户的结果和核实时间。",
+    "没有匹配的需验证账户时，深度刷新不会发起查询。",
+    "部分账户受限时，重开面板仍能看到同一登录、同一 BM 下 3 小时内已核实的结果。未读取的账户仍待核实。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-30T10:55:02Z",
-  "signature": "nAwohznCvUR75MpkIufh9PQN+GWOj/CYf5hCFBRquAZya8ZETf2H7O8SkCb77jcu1eT7PEKAIgfB0HZwhlq0zQ=="
+  "published_at": "2026-12-30T12:27:29Z",
+  "signature": "18BNwoGZuJGDT5dILyDoMVUMx1Otv5tV+ko+tN/HZhwqSWv/sbUf0mvCWHlTxLz+LT5o/AdwqQBfomDMBdf7FQ=="
 }
