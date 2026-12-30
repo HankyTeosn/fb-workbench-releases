@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.35",
+  "version": "3.49.36",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.35",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.35/fb-workbench-v3.49.35.zip",
-  "sha256": "0159bcbd65878f8e5fbd83af58c11db31377a5c857bb1f63c5e03db19a532220",
-  "size": 2087814,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.36",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.36/fb-workbench-v3.49.36.zip",
+  "sha256": "2b8c3654e18e50ed092f2142958e4ba4c99e39e4e3f78ef2450edf20e2532ba1",
+  "size": 2095586,
   "notes": [
-    "导入上户时，每个账户先确认首条广告并保存进度，再并行创建后续系列和广告组。其他账户可同时进行。",
-    "平台明确拒绝付款方式时，只暂停对应账户。只有本轮新建、经回读确认完全为空的组和系列才会自动回收。",
-    "遇到网络中断或回执不明，先核对已有广告。无法唯一匹配时保留待核对状态，避免重复创建。请从原存档续建。",
+    "批量绑卡按原配对顺序逐户显示结果，区分待验证、待核实、未提交和未执行。",
+    "账单页已显示目标卡尾号但仍需验证时，单独标注验证状态。列表未加载完整或保存结果不明时，保留待核实，避免误报或重复提交。",
+    "改进切换名单、清空输入和停止时的处理，避免旧结果覆盖当前内容。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-30T08:10:32Z",
-  "signature": "cSYt28B5933k7ZdH0sWf2z6B+r4qntYk669mEfIDJYC7ezsHqTnOy3IouWJAOiKGoiLvGFmgTFbD/4oQmhIGYw=="
+  "published_at": "2026-12-30T10:55:02Z",
+  "signature": "nAwohznCvUR75MpkIufh9PQN+GWOj/CYf5hCFBRquAZya8ZETf2H7O8SkCb77jcu1eT7PEKAIgfB0HZwhlq0zQ=="
 }
