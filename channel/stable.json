@@ -1,21 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.34",
+  "version": "3.49.35",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.34",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.34/fb-workbench-v3.49.34.zip",
-  "sha256": "c0b210d014e6821d543ffce823f864260133765c8d7f5972844751d7b742b06e",
-  "size": 2084416,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.35",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.35/fb-workbench-v3.49.35.zip",
+  "sha256": "0159bcbd65878f8e5fbd83af58c11db31377a5c857bb1f63c5e03db19a532220",
+  "size": 2087814,
   "notes": [
-    "资产页改为点击「开始扫描」后读取。资产和 BM 验卡结果按原核实时间复用 3 小时。查看新增、解封账户或最新状态，请点「深度刷新」。",
-    "「排除未验卡户」只排除 BM 验卡明确标记需验证的账户。无卡、过期和待核实的账户保留并标注，可另勾「仅已绑卡」。",
-    "多个入口合并重复查询。单户受限时其他正常户继续，名单和账单分别等待，深度刷新中断后只补查未完成部分。",
-    "总控台减少后台预加载，查询遇限时保留已读结果。日期数据未读全时保留原表并提示。",
-    "上户支持含超长多语言正文的大表。完整保留正文，按原行和语言位核对，减少手动拆表。",
+    "导入上户时，每个账户先确认首条广告并保存进度，再并行创建后续系列和广告组。其他账户可同时进行。",
+    "平台明确拒绝付款方式时，只暂停对应账户。只有本轮新建、经回读确认完全为空的组和系列才会自动回收。",
+    "遇到网络中断或回执不明，先核对已有广告。无法唯一匹配时保留待核对状态，避免重复创建。请从原存档续建。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-30T00:41:21Z",
-  "signature": "7SDIWJqDw6h1Lj8+Tm2O6fSi+fq4GB7ZF31WLgaUrj7uvYQ02czu2Q0jP0BjQIiHCPms3ZkvP3u0BYuBn2h7yA=="
+  "published_at": "2026-12-30T08:10:32Z",
+  "signature": "cSYt28B5933k7ZdH0sWf2z6B+r4qntYk669mEfIDJYC7ezsHqTnOy3IouWJAOiKGoiLvGFmgTFbD/4oQmhIGYw=="
 }
