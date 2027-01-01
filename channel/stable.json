@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.38",
+  "version": "3.49.39",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.38",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.38/fb-workbench-v3.49.38.zip",
-  "sha256": "dfecddea0d5a91817607934903b0840bd1ea61300727580a1ceb2a24721b41d3",
-  "size": 2156539,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.39",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.39/fb-workbench-v3.49.39.zip",
+  "sha256": "27ab8acc38fe494e4e3860a6214d76d777671f72604d8881f2b64e209fa98346",
+  "size": 2179287,
   "notes": [
-    "资产和 BM 按需补查账单，复用同一登录身份下的有效结果，重开面板或浏览器后减少重复查询。",
-    "资产页增加「仅已验卡」筛选，保留宽松筛选。查询进度可查看请求明细、缓存复用和待核实账户。",
-    "精简各模块的布局和常用操作，侧边栏入口回到顶栏。",
-    "上户按组预检素材。极速模式根据首条广告的实际耗时调整后续准备进度。",
-    "上户遇到 HTTP 500 后自动回查，查空仍保留待核对。核实缺失后，可在单户原表中选择符合条件的广告，在原组补建。",
-    "进度卡分别显示已建系列、建完系列、已建广告组和确认广告。创建成功不代表审核通过。",
+    "批量上户可按建完、未建完、未执行或剩余复制账户 ID，也可按原因筛选。停止任务后保留真实进度，续建前核对原表和存档，结果不明不重发。",
+    "上户和资产页粘贴名单时会提示错列、科学计数和疑似截断的编号。多列编号可指定账户列。",
+    "上户、资产和 BM 像素选户时显示筛选外的已选账户，支持只留可见和撤回。",
+    "资产搜索框输入「UTC-3 存活 已验卡」后按回车，可一次应用多个筛选条件。",
+    "BM 支持按名称、完整 ID 或尾号查找，同名时显示完整编号和角色。",
+    "BM 体检、共享资产和像素清单可手动补查超时或网络失败的项目，保留已查到的结果。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2026-12-30T19:14:38Z",
-  "signature": "uUL4zjocvEDG0uwp8MQ4qVU5SCbcHeYdbZDXO2EkvEwlcL8y8u+Z0+UUVOBhSqXsTue4vWwDEKgEYwGZ1XmcUg=="
+  "published_at": "2027-01-01T11:43:09Z",
+  "signature": "D2b8IW4tO9s9veiTWE/vk5nu5X4NYkuKdSkPNZZmd0HOJaJb3TYxxoSJPp9Avs97YlEnnJ/XHv2wzVmO+Fsg0A=="
 }
