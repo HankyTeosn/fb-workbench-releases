@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.40",
+  "version": "3.49.41",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.40",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.40/fb-workbench-v3.49.40.zip",
-  "sha256": "35845a09fa9dc467d0cfcfae0f02491a46a3dfaba99dcaff0977c5d8fe55828f",
-  "size": 2182436,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.41",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.41/fb-workbench-v3.49.41.zip",
+  "sha256": "e5e41d29cfebdfbdbbd49814d513642e90d54ba8e9ee8bd1f73acc486e0b0677",
+  "size": 2187083,
   "notes": [
-    "首次上户时，极速档会合并同一账户、同一任务内正在下载的相同封面，减少重复传输。",
-    "缺少封面的视频会优先复用视频检查返回的缩略图。若平台未提供可用图片，自动沿用原有查询方式。",
-    "一组有多条广告时，首条确认保存后再提前准备后续封面。账户并发上限和提交间隔保持不变。",
-    "遇到部分 HTTP 500 回执时，稍后再核对原广告组，结果不明的广告不会自动重发。",
+    "总控台的「素材分析」优先显示素材文件名。无法确认名称时显示素材标识，避免将广告文案当成文件名合并。",
+    "点击缩略图或名称即可查看图片、播放视频。合并后的素材可展开广告明细逐条预览，多语言广告会定位到所选语言。",
+    "点击「投放范围」或花费、购买、ROAS 等指标的表头即可排序，再点一次切换方向。排序和翻页复用已读取的数据。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2027-01-01T13:29:56Z",
-  "signature": "Pq1a9Cqf3Ca77xTj/JYLKOi2KIh1tSJb5OgBappjmXFwx9pnfJLhz12dmCoFYfiEOHI4GKE0giSwWrgY9o3NbQ=="
+  "published_at": "2027-01-01T20:31:17Z",
+  "signature": "/6rYnQ+rknQd5iZI+Q8E885i+HB7vBf+4zEJizCeyeol+0+UyBr8N1zG/h8gUStsYcxX2A6LgojMhOda2ZOYBQ=="
 }
