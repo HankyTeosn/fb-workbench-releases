@@ -1,19 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.42",
+  "version": "4.0.0",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.42",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.42/fb-workbench-v3.49.42.zip",
-  "sha256": "df4bbba1b34d5c27d18ab47037a12018c0549e87ef86a41e7fc615e5d77e723b",
-  "size": 2195641,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v4.0.0",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v4.0.0/fb-workbench-v4.0.0.zip",
+  "sha256": "ee0f859678e0b81997c1c6362d2f75153b0a6518260eaf16fe44a72c275cbca8",
+  "size": 5104284,
   "notes": [
-    "紧急开关广告和总控台批量操作按实际回执更新进度，部分完成时单独显示成功数。",
-    "自动调控支持一次选取超过 3000 个对象。系统按启用的规则分批评估，当前阶段全部核对通过后再执行，遇到结果不明时暂停后续批次。",
-    "在「调控规则 → 执行日志」按轮次查看时间、账户名和 ID、调整内容及逐项结果。可筛选结果、复制成功户 ID，原有记录单独保留。",
+    "新增星灵、星轨、雪峰、烟岚四套全局主题，默认使用星灵与夜巡形象。",
+    "在「更多 → 主题与动效」或点击首页主图右侧，可切换主题、星灵形象，预览或关闭动效。设置在本机保存。",
+    "总控台可跟随全局，原有六套独立配色也可继续使用。经典配色保留随系统、浅色和深色。",
+    "总控台的扫描条件移到顶部，调控日志可从右下角展开。按当前层级和规则需要读取数据，补充账户状态、规则核对和预算修改反馈。",
+    "「紧急开关广告」可以粘贴指定账户，或沿用上户已选名单，再按关键词定位系列。",
+    "账户列表收起明细后仍显示每日上限。优化普通通知折叠，保留付款、停用和安全提醒。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2027-01-02T00:10:43Z",
-  "signature": "FulHdrJcBdlvLc9jsCTkOzXZP1W2nfp3mEYDfCnCUm4TLAuZ9XN74cIwYZUS6Wur4pq2SqV5ydAtu4+qvlTfkg=="
+  "published_at": "2027-01-02T17:33:46Z",
+  "signature": "HjBstyPpebsDKWV4Z6jrzhH2Ml7mlCdU+QuU7poMwkzGcz0t7GtgWQL7ZPRL4ydm3nxiUE33+z1AuAZTR0taHg=="
 }
