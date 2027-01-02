@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.49.41",
+  "version": "3.49.42",
   "signer": "recovery-v1",
-  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.41",
-  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.41/fb-workbench-v3.49.41.zip",
-  "sha256": "e5e41d29cfebdfbdbbd49814d513642e90d54ba8e9ee8bd1f73acc486e0b0677",
-  "size": 2187083,
+  "release_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/tag/v3.49.42",
+  "download_url": "https://github.com/HankyTeosn/fb-workbench-releases/releases/download/v3.49.42/fb-workbench-v3.49.42.zip",
+  "sha256": "df4bbba1b34d5c27d18ab47037a12018c0549e87ef86a41e7fc615e5d77e723b",
+  "size": 2195641,
   "notes": [
-    "总控台的「素材分析」优先显示素材文件名。无法确认名称时显示素材标识，避免将广告文案当成文件名合并。",
-    "点击缩略图或名称即可查看图片、播放视频。合并后的素材可展开广告明细逐条预览，多语言广告会定位到所选语言。",
-    "点击「投放范围」或花费、购买、ROAS 等指标的表头即可排序，再点一次切换方向。排序和翻页复用已读取的数据。",
+    "紧急开关广告和总控台批量操作按实际回执更新进度，部分完成时单独显示成功数。",
+    "自动调控支持一次选取超过 3000 个对象。系统按启用的规则分批评估，当前阶段全部核对通过后再执行，遇到结果不明时暂停后续批次。",
+    "在「调控规则 → 执行日志」按轮次查看时间、账户名和 ID、调整内容及逐项结果。可筛选结果、复制成功户 ID，原有记录单独保留。",
     "更新前请先结束任务并保存临时输入。"
   ],
   "helper_sha256": "6a57237e333d14ca511809a239559f6c9261532e85a0de04eef96e989e4ad015",
-  "published_at": "2027-01-01T20:31:17Z",
-  "signature": "/6rYnQ+rknQd5iZI+Q8E885i+HB7vBf+4zEJizCeyeol+0+UyBr8N1zG/h8gUStsYcxX2A6LgojMhOda2ZOYBQ=="
+  "published_at": "2027-01-02T00:10:43Z",
+  "signature": "FulHdrJcBdlvLc9jsCTkOzXZP1W2nfp3mEYDfCnCUm4TLAuZ9XN74cIwYZUS6Wur4pq2SqV5ydAtu4+qvlTfkg=="
 }
